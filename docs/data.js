@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-11-28T06:01:15+00:00",
-  "crawled_at": "2026-11-28T04:33:55+00:00",
-  "today": "2026-11-28",
+  "generated_at": "2026-11-29T03:03:26+00:00",
+  "crawled_at": "2026-11-29T03:02:24+00:00",
+  "today": "2026-11-29",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -179,6 +179,38 @@ window.CONF_DATA = {
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/molodezhnaya-arkticheskaya-nauchnaya-sessiya",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "7b9c18d75d2d",
+      "title": "Синяя экономика в Арктике",
+      "organizer": "МИЭП МГИМО и научный студенческий клуб «Арктика»",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Право",
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2026-12-15",
+      "event_end": "2026-12-15",
+      "submission_deadline": "2026-12-08",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.917,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-29",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/blue-economy-arctic-15-12-26/",
           "published_date": null
         }
       ]
@@ -761,34 +793,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "2ef9fc54b38b",
-      "title": "XXIII конференция по типологии и грамматике для молодых исследователей",
-      "organizer": "Институт лингвистических исследований РАН",
-      "disciplines": [
-        "Филология и лингвистика"
-      ],
-      "event_start": "2026-11-26",
-      "event_end": "2026-11-28",
-      "submission_deadline": "2026-09-06",
-      "location": "Санкт-Петербург",
-      "format": "очно",
-      "official_url": "https://www.youngconfspb.com/e/main",
-      "confidence": 0.983,
-      "field_flags": [
-        "format"
-      ],
-      "first_seen": "2026-07-18",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "iling_ras",
-          "source_name": "ИЛИ РАН",
-          "url": "https://iling.spb.ru/conferences/2026/5058",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "5d7a9e96c4df",
       "title": "Управление и управляемость в Российской империи XVIII — начала XX века",
       "organizer": "Факультет истории и Центр изучения культурной памяти и символической политики Европейского университета",
@@ -973,39 +977,6 @@ window.CONF_DATA = {
           "source_name": "ЕУСПб",
           "url": "https://eusp.org/news/start-priema-zayavok-konferenciya-po-vizualnym-issledovaniyam-istorii-i-teorii-fotografii-posle-postfotografii",
           "published_date": "2026-08-31"
-        }
-      ]
-    },
-    {
-      "id": "2a94cb656557",
-      "title": "Международный конгресс «Ценность дружбы в истории российской цивилизации»",
-      "organizer": "Московский государственный университет имени М.В. Ломоносова",
-      "disciplines": [
-        "Психология",
-        "История и археология",
-        "Филология и лингвистика",
-        "Философия, этика, религиоведение"
-      ],
-      "event_start": "2026-11-27",
-      "event_end": "2026-11-28",
-      "submission_deadline": "2026-09-30",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-07-13",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "msu_events",
-          "source_name": "МГУ",
-          "url": "https://conf.msu.ru/rus/event/10383/",
-          "published_date": null
         }
       ]
     },
@@ -1242,40 +1213,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "6d9248129904",
-      "title": "Динамика трансформации корпоративных моделей в целях устойчивого развития: вызовы для развивающихся рынков капитала",
-      "organizer": "Школа финансов НИУ ВШЭ",
-      "disciplines": [
-        "Экономика и менеджмент"
-      ],
-      "event_start": "2026-11-27",
-      "event_end": "2026-11-28",
-      "submission_deadline": "2026-10-16",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "submission_deadline"
-      ],
-      "first_seen": "2026-07-13",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "hse_ann_sci",
-          "source_name": "НИУ ВШЭ",
-          "url": "https://economics.hse.ru/esgconference/announcements/1166068933.html",
-          "published_date": null
-        },
-        {
-          "source": "hse_conf",
-          "source_name": "НИУ ВШЭ (конференции)",
-          "url": "https://economics.hse.ru/esgconference/#about",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "b3feed14146f",
       "title": "Славянская взаимность в ХХ веке: К 80-летию проведения Славянского конгресса в Белграде в 1946 г.",
       "organizer": "Санкт-Петербургский государственный университет",
@@ -1491,43 +1428,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "bbd18bb78eb1",
-      "title": "I Международная научная конференция «Семиотика культуры и культурного ландшафта»",
-      "organizer": "НИТУ МИСИС, ИНИОН РАН, МГИК, IASSp+T",
-      "disciplines": [
-        "Филология и лингвистика",
-        "Философия, этика, религиоведение"
-      ],
-      "event_start": "2026-11-27",
-      "event_end": "2026-11-28",
-      "submission_deadline": "2026-11-05",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": "https://forms.yandex.ru/u/6aae3106eb61465b86ae89d0/",
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines"
-      ],
-      "first_seen": "2026-10-30",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "inion",
-          "source_name": "ИНИОН РАН",
-          "url": "https://inion.ru/ru/about/news/i-mezhdunarodnaia-nauchnaia-konferentciia-semiotika-kul-tury-i-kul-turnogo-landshafta/",
-          "published_date": null
-        },
-        {
-          "source": "inion",
-          "source_name": "ИНИОН РАН",
-          "url": "https://inion.ru/ru/about/news/i-mezhdunarodnaia-nauchnaia-konferentciia-semiotika-kul-tury-i-kul-turnogo-landshafta-anons/",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "24b72b31386e",
       "title": "Молодёжная конференция «Физика элементарных частиц и космология»",
       "organizer": "Московский институт электроники и математики им. А.Н. Тихонова",
@@ -1650,35 +1550,6 @@ window.CONF_DATA = {
           "source_name": "ИЭА РАН",
           "url": "https://iea-ras.ru/?p=22734",
           "published_date": "2026-10-29"
-        }
-      ]
-    },
-    {
-      "id": "bc0ee32c347f",
-      "title": "Развитие современной экономической науки: проблемы, тенденции, перспективы",
-      "organizer": "Кафедра финансов и финансового менеджмента и кафедра национальной экономики и государственного регулирования Одинцовского филиала МГИМО, Департамент статистики и анализа данных факультета экономических наук Национального исследовательского университета «Высшая школа экономики, студенческий научный клуб «Инвестор Финтеха» Одинцовского филиала МГИМО",
-      "disciplines": [
-        "Экономика и менеджмент"
-      ],
-      "event_start": "2026-11-26",
-      "event_end": "2026-11-28",
-      "submission_deadline": "2026-11-10",
-      "location": "Одинцово",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "official_url"
-      ],
-      "first_seen": "2026-11-02",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "mgimo_ann",
-          "source_name": "МГИМО",
-          "url": "https://mgimo.ru/about/news/announce/development-of-modern-economic-science-11-26/",
-          "published_date": null
         }
       ]
     },
@@ -1919,36 +1790,6 @@ window.CONF_DATA = {
           "source": "msu_events",
           "source_name": "МГУ",
           "url": "https://conf.msu.ru/rus/event/10748/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "63ff6b810421",
-      "title": "Тринадцатая международная научно-практическая конференция «Бизнес-психология: теория и практика»",
-      "organizer": "Не указано",
-      "disciplines": [
-        "Психология"
-      ],
-      "event_start": "2026-11-26",
-      "event_end": "2026-11-28",
-      "submission_deadline": "2026-11-16",
-      "location": null,
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.883,
-      "field_flags": [
-        "title",
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-07-16",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "hse_ann_sci",
-          "source_name": "НИУ ВШЭ",
-          "url": "https://www.hse.ru/ma/pb/announcements/1179766260.html",
           "published_date": null
         }
       ]
@@ -5243,6 +5084,34 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "2ef9fc54b38b",
+      "title": "XXIII конференция по типологии и грамматике для молодых исследователей",
+      "organizer": "Институт лингвистических исследований РАН",
+      "disciplines": [
+        "Филология и лингвистика"
+      ],
+      "event_start": "2026-11-26",
+      "event_end": "2026-11-28",
+      "submission_deadline": "2026-09-06",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": "https://www.youngconfspb.com/e/main",
+      "confidence": 0.983,
+      "field_flags": [
+        "format"
+      ],
+      "first_seen": "2026-07-18",
+      "status": "past",
+      "sources": [
+        {
+          "source": "iling_ras",
+          "source_name": "ИЛИ РАН",
+          "url": "https://iling.spb.ru/conferences/2026/5058",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "5b9b2104a5ca",
       "title": "Научно-практический круглый стол: «Выборы в год 120-летия учреждения Государственной Думы России: каким быть парламенту нового созыва?!»",
       "organizer": "Отдел правоведения ИНИОН РАН",
@@ -6266,6 +6135,39 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "2a94cb656557",
+      "title": "Международный конгресс «Ценность дружбы в истории российской цивилизации»",
+      "organizer": "Московский государственный университет имени М.В. Ломоносова",
+      "disciplines": [
+        "Психология",
+        "История и археология",
+        "Филология и лингвистика",
+        "Философия, этика, религиоведение"
+      ],
+      "event_start": "2026-11-27",
+      "event_end": "2026-11-28",
+      "submission_deadline": "2026-09-30",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-07-13",
+      "status": "past",
+      "sources": [
+        {
+          "source": "msu_events",
+          "source_name": "МГУ",
+          "url": "https://conf.msu.ru/rus/event/10383/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "3c4e09301265",
       "title": "IV Всероссийская научная конференция по источниковедению стран Востока",
       "organizer": "Институт стран Азии и Африки МГУ имени М.В. Ломоносова, Лаборатория востоковедения и компаративистики ШАГИ ИОН РАНХиГС",
@@ -7041,6 +6943,40 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "6d9248129904",
+      "title": "Динамика трансформации корпоративных моделей в целях устойчивого развития: вызовы для развивающихся рынков капитала",
+      "organizer": "Школа финансов НИУ ВШЭ",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2026-11-27",
+      "event_end": "2026-11-28",
+      "submission_deadline": "2026-10-16",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "submission_deadline"
+      ],
+      "first_seen": "2026-07-13",
+      "status": "past",
+      "sources": [
+        {
+          "source": "hse_ann_sci",
+          "source_name": "НИУ ВШЭ",
+          "url": "https://economics.hse.ru/esgconference/announcements/1166068933.html",
+          "published_date": null
+        },
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://economics.hse.ru/esgconference/#about",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "b98117500da0",
       "title": "Конференция имени А.А. Высоковского: «Путь преемственности»",
       "organizer": "Факультет городского и регионального развития НИУ ВШЭ",
@@ -7803,6 +7739,43 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "bbd18bb78eb1",
+      "title": "I Международная научная конференция «Семиотика культуры и культурного ландшафта»",
+      "organizer": "НИТУ МИСИС, ИНИОН РАН, МГИК, IASSp+T",
+      "disciplines": [
+        "Филология и лингвистика",
+        "Философия, этика, религиоведение"
+      ],
+      "event_start": "2026-11-27",
+      "event_end": "2026-11-28",
+      "submission_deadline": "2026-11-05",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": "https://forms.yandex.ru/u/6aae3106eb61465b86ae89d0/",
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-10-30",
+      "status": "past",
+      "sources": [
+        {
+          "source": "inion",
+          "source_name": "ИНИОН РАН",
+          "url": "https://inion.ru/ru/about/news/i-mezhdunarodnaia-nauchnaia-konferentciia-semiotika-kul-tury-i-kul-turnogo-landshafta/",
+          "published_date": null
+        },
+        {
+          "source": "inion",
+          "source_name": "ИНИОН РАН",
+          "url": "https://inion.ru/ru/about/news/i-mezhdunarodnaia-nauchnaia-konferentciia-semiotika-kul-tury-i-kul-turnogo-landshafta-anons/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "a2ac84a99d9e",
       "title": "V Oeconomicus Forum",
       "organizer": "Экономический клуб Oeconomicus им. А.В.Макаренко и факультет МЭО при поддержке Эндаумента МГИМО",
@@ -7953,6 +7926,35 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "bc0ee32c347f",
+      "title": "Развитие современной экономической науки: проблемы, тенденции, перспективы",
+      "organizer": "Кафедра финансов и финансового менеджмента и кафедра национальной экономики и государственного регулирования Одинцовского филиала МГИМО, Департамент статистики и анализа данных факультета экономических наук Национального исследовательского университета «Высшая школа экономики, студенческий научный клуб «Инвестор Финтеха» Одинцовского филиала МГИМО",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2026-11-26",
+      "event_end": "2026-11-28",
+      "submission_deadline": "2026-11-10",
+      "location": "Одинцово",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "official_url"
+      ],
+      "first_seen": "2026-11-02",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/development-of-modern-economic-science-11-26/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "a1cbd6b34ff0",
       "title": "VI Международная конференция по социальной нейронауке в экологически валидных условиях «Городские пространства и мозг человека»",
       "organizer": "Международная лаборатория социальной нейробиологии Института когнитивных нейронаук НИУ ВШЭ",
@@ -8010,6 +8012,36 @@ window.CONF_DATA = {
           "source": "socinst",
           "source_name": "Социологический институт РАН",
           "url": "https://socinst.ru/conferences/germansspb2026/#files",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "63ff6b810421",
+      "title": "Тринадцатая международная научно-практическая конференция «Бизнес-психология: теория и практика»",
+      "organizer": "Не указано",
+      "disciplines": [
+        "Психология"
+      ],
+      "event_start": "2026-11-26",
+      "event_end": "2026-11-28",
+      "submission_deadline": "2026-11-16",
+      "location": null,
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.883,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-07-16",
+      "status": "past",
+      "sources": [
+        {
+          "source": "hse_ann_sci",
+          "source_name": "НИУ ВШЭ",
+          "url": "https://www.hse.ru/ma/pb/announcements/1179766260.html",
           "published_date": null
         }
       ]
