@@ -1,8 +1,8 @@
 {
   "version": "0.23.0",
-  "generated_at": "2026-11-30T07:44:34+00:00",
-  "crawled_at": "2026-11-30T07:08:55+00:00",
-  "today": "2026-11-30",
+  "generated_at": "2026-12-01T03:04:22+00:00",
+  "crawled_at": "2026-12-01T03:03:45+00:00",
+  "today": "2026-12-01",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -850,37 +850,6 @@
           "source_name": "ЕУСПб",
           "url": "https://eusp.org/news/start-priema-zayavok-konferenciya-respublikanizm-teoriya-istoriya-sovremennye-praktiki",
           "published_date": "2026-07-08"
-        }
-      ]
-    },
-    {
-      "id": "ad1777adb72f",
-      "title": "8 Международная конференция по физике частиц и астрофизике (ICPPA-2026)",
-      "organizer": "НИЯУ МИФИ",
-      "disciplines": [
-        "Физика"
-      ],
-      "event_start": "2026-11-27",
-      "event_end": "2026-11-30",
-      "submission_deadline": "2026-09-14",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": "https://icppa-2026.ru",
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines",
-        "event_start",
-        "event_end",
-        "official_url"
-      ],
-      "first_seen": "2026-10-17",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "mipt_events",
-          "source_name": "МФТИ",
-          "url": "https://mipt.ru/institute/events/registratsiya-na-8-mezhdunarodnuyu-konferentsiyu-po-fizike-chastits-i-astrofizike-icppa-2026",
-          "published_date": "2026-07-13"
         }
       ]
     },
@@ -1994,35 +1963,6 @@
           "source": "hse_ann_sci",
           "source_name": "НИУ ВШЭ",
           "url": "https://www.hse.ru/unesco/announcements/1172055508.html",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "2684fab29c00",
-      "title": "История современной России: методологические подходы, источниковая база, историографические дискуссии и новые исследовательские инструменты",
-      "organizer": "кафедра истории России новейшего времени и Учебно-научный центр «Новая Россия. История постсоветской России» РГГУ",
-      "disciplines": [
-        "История и археология"
-      ],
-      "event_start": "2026-11-30",
-      "event_end": "2026-11-30",
-      "submission_deadline": "2026-11-25",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 1.0,
-      "field_flags": [
-        "location",
-        "official_url"
-      ],
-      "first_seen": "2026-11-07",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "rsuh",
-          "source_name": "РГГУ",
-          "url": "https://www.rsuh.ru/anons/ot-perestroyki-do-sovremennosti-v-rggu-obsudyat-novye-podkhody-k-izucheniyu-istorii-rossii/",
           "published_date": null
         }
       ]
@@ -5382,6 +5322,37 @@
       ]
     },
     {
+      "id": "ad1777adb72f",
+      "title": "8 Международная конференция по физике частиц и астрофизике (ICPPA-2026)",
+      "organizer": "НИЯУ МИФИ",
+      "disciplines": [
+        "Физика"
+      ],
+      "event_start": "2026-11-27",
+      "event_end": "2026-11-30",
+      "submission_deadline": "2026-09-14",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": "https://icppa-2026.ru",
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-10-17",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mipt_events",
+          "source_name": "МФТИ",
+          "url": "https://mipt.ru/institute/events/registratsiya-na-8-mezhdunarodnuyu-konferentsiyu-po-fizike-chastits-i-astrofizike-icppa-2026",
+          "published_date": "2026-07-13"
+        }
+      ]
+    },
+    {
       "id": "d27e6de39ca4",
       "title": "XXI международная молодежная научная конференция «Экологические проблемы природопользования. Геоэкология — 2026»",
       "organizer": "Санкт-Петербургский государственный университет",
@@ -8162,6 +8133,35 @@
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/fizcult",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "2684fab29c00",
+      "title": "История современной России: методологические подходы, источниковая база, историографические дискуссии и новые исследовательские инструменты",
+      "organizer": "кафедра истории России новейшего времени и Учебно-научный центр «Новая Россия. История постсоветской России» РГГУ",
+      "disciplines": [
+        "История и археология"
+      ],
+      "event_start": "2026-11-30",
+      "event_end": "2026-11-30",
+      "submission_deadline": "2026-11-25",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 1.0,
+      "field_flags": [
+        "location",
+        "official_url"
+      ],
+      "first_seen": "2026-11-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "rsuh",
+          "source_name": "РГГУ",
+          "url": "https://www.rsuh.ru/anons/ot-perestroyki-do-sovremennosti-v-rggu-obsudyat-novye-podkhody-k-izucheniyu-istorii-rossii/",
           "published_date": null
         }
       ]
