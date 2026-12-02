@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-01T03:04:22+00:00",
-  "crawled_at": "2026-12-01T03:03:45+00:00",
-  "today": "2026-12-01",
+  "generated_at": "2026-12-02T08:31:43+00:00",
+  "crawled_at": "2026-12-02T07:46:05+00:00",
+  "today": "2026-12-02",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -90,68 +90,6 @@ window.CONF_DATA = {
     }
   ],
   "conferences": [
-    {
-      "id": "069454ec525b",
-      "title": "The 8th International Conference «Topical Issues of International Political Geography»",
-      "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
-      "disciplines": [
-        "Политология и международные отношения (включая ГМУ)"
-      ],
-      "event_start": "2026-12-25",
-      "event_end": "2026-12-26",
-      "submission_deadline": "2026-12-01",
-      "location": "Санкт-Петербург",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.967,
-      "field_flags": [
-        "title",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-22",
-      "status": "open",
-      "sources": [
-        {
-          "source": "socinst",
-          "source_name": "Социологический институт РАН",
-          "url": "https://socinst.ru/conferences/tipg2026/#files",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "153fb4ed3524",
-      "title": "Студенческая научно-практическая конференция им. Л.Л. Любимова",
-      "organizer": "НИУ ВШЭ – Пермь",
-      "disciplines": [
-        "Экономика и менеджмент",
-        "Право",
-        "История и археология",
-        "Филология и лингвистика"
-      ],
-      "event_start": "2027-01-25",
-      "event_end": "2027-01-25",
-      "submission_deadline": "2026-12-01",
-      "location": "Пермь",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-10-23",
-      "status": "open",
-      "sources": [
-        {
-          "source": "perm_ann_sci",
-          "source_name": "НИУ ВШЭ (Пермь)",
-          "url": "https://perm.hse.ru/lyubimov/",
-          "published_date": null
-        }
-      ]
-    },
     {
       "id": "cca808c46c72",
       "title": "Молодежная Арктическая научная сессия",
@@ -2031,6 +1969,68 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "069454ec525b",
+      "title": "The 8th International Conference «Topical Issues of International Political Geography»",
+      "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
+      "disciplines": [
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2026-12-25",
+      "event_end": "2026-12-26",
+      "submission_deadline": "2026-12-01",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-11-22",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "socinst",
+          "source_name": "Социологический институт РАН",
+          "url": "https://socinst.ru/conferences/tipg2026/#files",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "153fb4ed3524",
+      "title": "Студенческая научно-практическая конференция им. Л.Л. Любимова",
+      "organizer": "НИУ ВШЭ – Пермь",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Право",
+        "История и археология",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2027-01-25",
+      "event_end": "2027-01-25",
+      "submission_deadline": "2026-12-01",
+      "location": "Пермь",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-10-23",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "perm_ann_sci",
+          "source_name": "НИУ ВШЭ (Пермь)",
+          "url": "https://perm.hse.ru/lyubimov/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "59bc066474f3",
       "title": "Международная научная конференция «Археология, история и этнография скотоводов и кочевников Сибири и Центральной Азии»",
       "organizer": "Санкт-Петербургский государственный университет, Институт истории материальной культуры РАН, Государственный Эрмитаж, Музей антропологии и этнографии им. Петра Великого РАН и Российский этнографический музей",
@@ -2685,6 +2685,35 @@ window.CONF_DATA = {
           "source": "socinst",
           "source_name": "Социологический институт РАН",
           "url": "https://socinst.ru/conferences/kugel2026/#files",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "323edf1bdc6f",
+      "title": "Искусственный интеллект в преподавании и изучении восточных языков: академические практики и перспективы",
+      "organizer": "Школа востоковедения факультета мировой экономики и мировой политики и Институт классического Востока и античности факультета гуманитарных наук НИУ ВШЭ",
+      "disciplines": [
+        "Образование",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2026-03-27",
+      "event_end": "2026-03-27",
+      "submission_deadline": "2026-03-22",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-02",
+      "status": "past",
+      "sources": [
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://oriental.hse.ru/announcements/1132863445.html",
           "published_date": null
         }
       ]
