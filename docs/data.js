@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-02T08:31:43+00:00",
-  "crawled_at": "2026-12-02T07:46:05+00:00",
-  "today": "2026-12-02",
+  "generated_at": "2026-12-03T07:19:00+00:00",
+  "crawled_at": "2026-12-03T06:44:21+00:00",
+  "today": "2026-12-03",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -1181,68 +1181,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "3fb1aa29807f",
-      "title": "Всероссийская научная конференция «Научная биография — вид исторического исследования Нового и новейшего времени»",
-      "organizer": "Санкт-Петербургский государственный университет",
-      "disciplines": [
-        "История и археология"
-      ],
-      "event_start": "2026-12-02",
-      "event_end": "2026-12-02",
-      "submission_deadline": "2026-10-31",
-      "location": "Санкт-Петербург",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "official_url"
-      ],
-      "first_seen": "2026-10-20",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "spbu_events",
-          "source_name": "СПбГУ",
-          "url": "https://events.spbu.ru/hist-bio",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "b9cef332a398",
-      "title": "VIII Международная научно-практическая конференция «Искусственный интеллект в науке, образовании и технологиях»",
-      "organizer": "Департамент иностранных языков и Центр прикладных лингвистических исследований и тестирования «ИСТОК»",
-      "disciplines": [
-        "Компьютерные науки",
-        "Образование",
-        "Медиа и коммуникации"
-      ],
-      "event_start": "2026-12-01",
-      "event_end": "2026-12-02",
-      "submission_deadline": "2026-11-01",
-      "location": "Долгопрудный",
-      "format": "гибрид",
-      "official_url": "https://nwcc-conference.com/icaiset2026",
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "disciplines",
-        "event_start",
-        "event_end"
-      ],
-      "first_seen": "2026-10-19",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "mipt_events",
-          "source_name": "МФТИ",
-          "url": "https://mipt.ru/institute/events/viii-mezhdunarodnaya-nauchno-prakticheskaya-konferentsiya-iskusstvennyy-intellekt-v-nauke-obrazovani",
-          "published_date": "2026-09-29"
-        }
-      ]
-    },
-    {
       "id": "7f846ac7afce",
       "title": "Изображение и культ: сакральные образы в христианских традициях",
       "organizer": "ИОН РАНХиГС, РГГУ и МАЭ РАН",
@@ -1457,36 +1395,6 @@ window.CONF_DATA = {
           "source_name": "ИЭА РАН",
           "url": "https://iea-ras.ru/?p=22734",
           "published_date": "2026-10-29"
-        }
-      ]
-    },
-    {
-      "id": "4f3cd46b1840",
-      "title": "III Студенческая научная конференция «Terra Scientiarum: гуманитарные и междисциплинарные исследования»",
-      "organizer": "Отдел литературоведения ИНИОН РАН; Кафедра истории зарубежной литературы МГУ им. М.В. Ломоносова",
-      "disciplines": [
-        "Филология и лингвистика",
-        "Философия, этика, религиоведение",
-        "Искусствоведение"
-      ],
-      "event_start": "2026-12-01",
-      "event_end": "2026-12-02",
-      "submission_deadline": "2026-11-10",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.9,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-10-17",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "inion",
-          "source_name": "ИНИОН РАН",
-          "url": "https://inion.ru/ru/about/news/iii-studencheskaia-nauchnaia-konferentciia-terra-scientiarum-gumanitarnye-i-mezhdistciplinarnye-issledovaniia-2026-anons/",
-          "published_date": null
         }
       ]
     },
@@ -7456,6 +7364,35 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "3fb1aa29807f",
+      "title": "Всероссийская научная конференция «Научная биография — вид исторического исследования Нового и новейшего времени»",
+      "organizer": "Санкт-Петербургский государственный университет",
+      "disciplines": [
+        "История и археология"
+      ],
+      "event_start": "2026-12-02",
+      "event_end": "2026-12-02",
+      "submission_deadline": "2026-10-31",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "official_url"
+      ],
+      "first_seen": "2026-10-20",
+      "status": "past",
+      "sources": [
+        {
+          "source": "spbu_events",
+          "source_name": "СПбГУ",
+          "url": "https://events.spbu.ru/hist-bio",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "6912bc1610ca",
       "title": "V Международная конференция «Цифровая трансформация международной экономической системы»",
       "organizer": "МГИМО",
@@ -7609,6 +7546,39 @@ window.CONF_DATA = {
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/journ_duty",
           "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "b9cef332a398",
+      "title": "VIII Международная научно-практическая конференция «Искусственный интеллект в науке, образовании и технологиях»",
+      "organizer": "Департамент иностранных языков и Центр прикладных лингвистических исследований и тестирования «ИСТОК»",
+      "disciplines": [
+        "Компьютерные науки",
+        "Образование",
+        "Медиа и коммуникации"
+      ],
+      "event_start": "2026-12-01",
+      "event_end": "2026-12-02",
+      "submission_deadline": "2026-11-01",
+      "location": "Долгопрудный",
+      "format": "гибрид",
+      "official_url": "https://nwcc-conference.com/icaiset2026",
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "event_start",
+        "event_end"
+      ],
+      "first_seen": "2026-10-19",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mipt_events",
+          "source_name": "МФТИ",
+          "url": "https://mipt.ru/institute/events/viii-mezhdunarodnaya-nauchno-prakticheskaya-konferentsiya-iskusstvennyy-intellekt-v-nauke-obrazovani",
+          "published_date": "2026-09-29"
         }
       ]
     },
@@ -7950,6 +7920,36 @@ window.CONF_DATA = {
           "source": "mgimo_ann",
           "source_name": "МГИМО",
           "url": "https://mgimo.ru/about/news/announce/development-of-modern-economic-science-11-26/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "4f3cd46b1840",
+      "title": "III Студенческая научная конференция «Terra Scientiarum: гуманитарные и междисциплинарные исследования»",
+      "organizer": "Отдел литературоведения ИНИОН РАН; Кафедра истории зарубежной литературы МГУ им. М.В. Ломоносова",
+      "disciplines": [
+        "Филология и лингвистика",
+        "Философия, этика, религиоведение",
+        "Искусствоведение"
+      ],
+      "event_start": "2026-12-01",
+      "event_end": "2026-12-02",
+      "submission_deadline": "2026-11-10",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.9,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-10-17",
+      "status": "past",
+      "sources": [
+        {
+          "source": "inion",
+          "source_name": "ИНИОН РАН",
+          "url": "https://inion.ru/ru/about/news/iii-studencheskaia-nauchnaia-konferentciia-terra-scientiarum-gumanitarnye-i-mezhdistciplinarnye-issledovaniia-2026-anons/",
           "published_date": null
         }
       ]
