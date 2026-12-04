@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-03T07:19:00+00:00",
-  "crawled_at": "2026-12-03T06:44:21+00:00",
-  "today": "2026-12-03",
+  "generated_at": "2026-12-04T03:07:58+00:00",
+  "crawled_at": "2026-12-04T03:06:55+00:00",
+  "today": "2026-12-04",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -994,38 +994,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "b41d4103fb7c",
-      "title": "Финатлон форум «Профессионалы будущего»",
-      "organizer": "Российский государственный гуманитарный университет",
-      "disciplines": [
-        "Экономика и менеджмент",
-        "Социальная и экономическая география (включая урбанистику и транспорт)",
-        "Философия, этика, религиоведение"
-      ],
-      "event_start": "2026-11-23",
-      "event_end": "2026-12-03",
-      "submission_deadline": "2026-10-09",
-      "location": "онлайн",
-      "format": "гибрид",
-      "official_url": "https://finatlonforum.ru",
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-09-30",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "rsuh",
-          "source_name": "РГГУ",
-          "url": "https://www.rsuh.ru/anons/ix-finatlon-forum-professionaly-budushchego/",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "59cf5d39bfbe",
       "title": "X Международный форум «Аrs Sacra Audit»",
       "organizer": "Московский государственный университет имени М.В.Ломоносова, Высшая школа государственного аудита, Студенческое научное общество ВШГА",
@@ -1491,36 +1459,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "ecd57b04eb51",
-      "title": "Неология. Неография — 2026",
-      "organizer": "Группа Словарей новых слов Отдела лексикографии современного русского языка Института лингвистических исследований Российской академии наук",
-      "disciplines": [
-        "Филология и лингвистика"
-      ],
-      "event_start": "2026-12-01",
-      "event_end": "2026-12-03",
-      "submission_deadline": "2026-11-15",
-      "location": null,
-      "format": "онлайн",
-      "official_url": null,
-      "confidence": 0.983,
-      "field_flags": [
-        "title",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-07-18",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "iling_ras",
-          "source_name": "ИЛИ РАН",
-          "url": "https://iling.spb.ru/conferences/2026/5060",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "3b82184edb6f",
       "title": "Философия в XXI веке: новые стратегии философского поиска",
       "organizer": "Совет молодых ученых философского факультета МГУ имени М.В. Ломоносова",
@@ -1605,35 +1543,6 @@ window.CONF_DATA = {
           "source": "msu_events",
           "source_name": "МГУ",
           "url": "https://conf.msu.ru/rus/event/10748/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "9d26e154f4bf",
-      "title": "СМИ и журналистика: слово молодым",
-      "organizer": "Факультет журналистики МГУ имени М.В. Ломоносова",
-      "disciplines": [
-        "Медиа и коммуникации"
-      ],
-      "event_start": "2026-12-03",
-      "event_end": "2026-12-03",
-      "submission_deadline": "2026-11-16",
-      "location": "Москва",
-      "format": "онлайн",
-      "official_url": "https://forms.yandex.ru/u/6abce4be1f1eb51f1d875d80/",
-      "confidence": 0.967,
-      "field_flags": [
-        "location",
-        "disciplines"
-      ],
-      "first_seen": "2026-10-02",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "msu_events",
-          "source_name": "МГУ",
-          "url": "https://conf.msu.ru/rus/event/9088/",
           "published_date": null
         }
       ]
@@ -6549,6 +6458,38 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "b41d4103fb7c",
+      "title": "Финатлон форум «Профессионалы будущего»",
+      "organizer": "Российский государственный гуманитарный университет",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Социальная и экономическая география (включая урбанистику и транспорт)",
+        "Философия, этика, религиоведение"
+      ],
+      "event_start": "2026-11-23",
+      "event_end": "2026-12-03",
+      "submission_deadline": "2026-10-09",
+      "location": "онлайн",
+      "format": "гибрид",
+      "official_url": "https://finatlonforum.ru",
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-09-30",
+      "status": "past",
+      "sources": [
+        {
+          "source": "rsuh",
+          "source_name": "РГГУ",
+          "url": "https://www.rsuh.ru/anons/ix-finatlon-forum-professionaly-budushchego/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "3526eb60d496",
       "title": "Феномен М. Ю. Лермонтова",
       "organizer": "Московский государственный университет имени М.В.Ломоносова, Филологический факультет, Кафедра истории русской литературы, Московское лермонтовское общество",
@@ -8017,6 +7958,36 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "ecd57b04eb51",
+      "title": "Неология. Неография — 2026",
+      "organizer": "Группа Словарей новых слов Отдела лексикографии современного русского языка Института лингвистических исследований Российской академии наук",
+      "disciplines": [
+        "Филология и лингвистика"
+      ],
+      "event_start": "2026-12-01",
+      "event_end": "2026-12-03",
+      "submission_deadline": "2026-11-15",
+      "location": null,
+      "format": "онлайн",
+      "official_url": null,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-07-18",
+      "status": "past",
+      "sources": [
+        {
+          "source": "iling_ras",
+          "source_name": "ИЛИ РАН",
+          "url": "https://iling.spb.ru/conferences/2026/5060",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "63ff6b810421",
       "title": "Тринадцатая международная научно-практическая конференция «Бизнес-психология: теория и практика»",
       "organizer": "Не указано",
@@ -8042,6 +8013,35 @@ window.CONF_DATA = {
           "source": "hse_ann_sci",
           "source_name": "НИУ ВШЭ",
           "url": "https://www.hse.ru/ma/pb/announcements/1179766260.html",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "9d26e154f4bf",
+      "title": "СМИ и журналистика: слово молодым",
+      "organizer": "Факультет журналистики МГУ имени М.В. Ломоносова",
+      "disciplines": [
+        "Медиа и коммуникации"
+      ],
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-03",
+      "submission_deadline": "2026-11-16",
+      "location": "Москва",
+      "format": "онлайн",
+      "official_url": "https://forms.yandex.ru/u/6abce4be1f1eb51f1d875d80/",
+      "confidence": 0.967,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-10-02",
+      "status": "past",
+      "sources": [
+        {
+          "source": "msu_events",
+          "source_name": "МГУ",
+          "url": "https://conf.msu.ru/rus/event/9088/",
           "published_date": null
         }
       ]
