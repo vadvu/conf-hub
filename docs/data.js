@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-05T07:51:05+00:00",
-  "crawled_at": "2026-12-05T07:51:04+00:00",
-  "today": "2026-12-05",
+  "generated_at": "2026-12-06T03:04:48+00:00",
+  "crawled_at": "2026-12-06T03:02:34+00:00",
+  "today": "2026-12-06",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -329,6 +329,37 @@ window.CONF_DATA = {
           "source": "hse_conf",
           "source_name": "НИУ ВШЭ (конференции)",
           "url": "https://economics.hse.ru/depe/announcements/1221372740.html",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "fb319db4b2f1",
+      "title": "XXVII Апрельская международная научная конференция имени Е.Г. Ясина",
+      "organizer": "Национальный исследовательский университет «Высшая школа экономики»",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Социология (включая демографию и антропологию)",
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2027-04-13",
+      "event_end": "2027-04-16",
+      "submission_deadline": "2026-12-30",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.9,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-06",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://conf.hse.ru/2027/",
           "published_date": null
         }
       ]
@@ -731,38 +762,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "b2688bc507d2",
-      "title": "Междисциплинарный форум «Искусственный интеллект в исследованиях голоса и речи»",
-      "organizer": "СПбГУ",
-      "disciplines": [
-        "Компьютерные науки",
-        "Психология",
-        "Филология и лингвистика"
-      ],
-      "event_start": "2026-12-03",
-      "event_end": "2026-12-05",
-      "submission_deadline": "2026-09-15",
-      "location": "Санкт-Петербург",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-08-08",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "spbu_events",
-          "source_name": "СПбГУ",
-          "url": "https://events.spbu.ru/voice_ai",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "9cdd235c4412",
       "title": "VII Всероссийский демографический форум",
       "organizer": "Институт социальной демографии ФНИСЦ РАН, Научный совет РАН «Демографическое развитие и демографическая политика Российской Федерации»",
@@ -856,83 +855,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "ad455c02c49c",
-      "title": "Коморбидное поле 3.0: социальное благополучие, здоровье и медицина во множественных контекстах",
-      "organizer": "Центр сравнительных исследований социального благополучия НИУ ВШЭ при участии факультета гуманитарных наук и Санкт-Петербургской школы гуманитарных наук и искусств НИУ ВШЭ, Европейского университета в Санкт-Петербурге и Сеченовского университета",
-      "disciplines": [
-        "Психология",
-        "Социология (включая демографию и антропологию)",
-        "Медиа и коммуникации",
-        "Филология и лингвистика"
-      ],
-      "event_start": "2026-12-03",
-      "event_end": "2026-12-05",
-      "submission_deadline": "2026-10-04",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-09-08",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "lcsr",
-          "source_name": "ЦенСИБ НИУ ВШЭ",
-          "url": "https://www.hse.ru/news/science/1198495805.html",
-          "published_date": "2026-09-07"
-        },
-        {
-          "source": "eusp",
-          "source_name": "ЕУСПб",
-          "url": "https://eusp.org/news/otkryt-priem-zayavok-na-konferenciyu-komorbidnoe-pole-30-socialnoe-blagopoluchie-zdorove-i-medicina-vo-mnozhestvennykh-kontekstakh",
-          "published_date": "2026-09-18"
-        },
-        {
-          "source": "hse_conf",
-          "source_name": "НИУ ВШЭ (конференции)",
-          "url": "https://lcsr.hse.ru/conference-medicine2026",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "202f5d477e82",
-      "title": "Междисциплинарная научная конференция «Коморбидное поле 3.0: социальное благополучие, здоровье и медицина во множественных контекстах»",
-      "organizer": "Центр сравнительных исследований социального благополучия Факультета социальных наук НИУ ВШЭ",
-      "disciplines": [
-        "Здравоохранение",
-        "Психология",
-        "Социология (включая демографию и антропологию)",
-        "Медиа и коммуникации"
-      ],
-      "event_start": "2026-12-03",
-      "event_end": "2026-12-05",
-      "submission_deadline": "2026-10-04",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "disciplines"
-      ],
-      "first_seen": "2026-08-05",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "lcsr",
-          "source_name": "ЦенСИБ НИУ ВШЭ",
-          "url": "https://lcsr.hse.ru/news/1186439389.html",
-          "published_date": "2026-08-04"
-        }
-      ]
-    },
-    {
       "id": "59cf5d39bfbe",
       "title": "X Международный форум «Аrs Sacra Audit»",
       "organizer": "Московский государственный университет имени М.В.Ломоносова, Высшая школа государственного аудита, Студенческое научное общество ВШГА",
@@ -1022,36 +944,6 @@ window.CONF_DATA = {
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/slav_congress",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "7f846ac7afce",
-      "title": "Изображение и культ: сакральные образы в христианских традициях",
-      "organizer": "ИОН РАНХиГС, РГГУ и МАЭ РАН",
-      "disciplines": [
-        "История и археология",
-        "Филология и лингвистика",
-        "Философия, этика, религиоведение"
-      ],
-      "event_start": "2026-12-04",
-      "event_end": "2026-12-05",
-      "submission_deadline": "2026-11-01",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-09-16",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "ion_ranepa",
-          "source_name": "ИОН РАНХиГС",
-          "url": "https://ion.ranepa.ru/announcement/nauchnaya-konferentsiya-izobrazhenie-i-kult-sakralnye-obrazy-v-khristianskikh-traditsiyakh-proydet-4/",
           "published_date": null
         }
       ]
@@ -1506,6 +1398,35 @@ window.CONF_DATA = {
           "source": "perm_ann_sci",
           "source_name": "НИУ ВШЭ (Пермь)",
           "url": "https://perm.hse.ru/lyubimov/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "aa7f914ae4b9",
+      "title": "Налоги в меняющемся мире: национальный суверенитет и глобальная повестка",
+      "organizer": "кафедра учета, статистики и аудита Факультета международных экономических отношений при организационной поддержке Совета молодых ученых",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2026-12-16",
+      "event_end": "2026-12-16",
+      "submission_deadline": "2026-12-04",
+      "location": null,
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "official_url"
+      ],
+      "first_seen": "2026-12-06",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/taxation-changing-world-16-12-26/",
           "published_date": null
         }
       ]
@@ -5110,6 +5031,38 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "b2688bc507d2",
+      "title": "Междисциплинарный форум «Искусственный интеллект в исследованиях голоса и речи»",
+      "organizer": "СПбГУ",
+      "disciplines": [
+        "Компьютерные науки",
+        "Психология",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-05",
+      "submission_deadline": "2026-09-15",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-08-08",
+      "status": "past",
+      "sources": [
+        {
+          "source": "spbu_events",
+          "source_name": "СПбГУ",
+          "url": "https://events.spbu.ru/voice_ai",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "f6c71f3455dc",
       "title": "Четвертые Новиковские чтения: Феномен текста в современном гуманитарном знании: границы понятия",
       "organizer": "ИНИОН РАН",
@@ -6089,6 +6042,83 @@ window.CONF_DATA = {
           "source_name": "РГГУ",
           "url": "https://www.rsuh.ru/anons/v-rggu-obsudyat-istochnikovedcheskie-podkhody-k-izucheniyu-istorii-povsednevnosti/",
           "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "ad455c02c49c",
+      "title": "Коморбидное поле 3.0: социальное благополучие, здоровье и медицина во множественных контекстах",
+      "organizer": "Центр сравнительных исследований социального благополучия НИУ ВШЭ при участии факультета гуманитарных наук и Санкт-Петербургской школы гуманитарных наук и искусств НИУ ВШЭ, Европейского университета в Санкт-Петербурге и Сеченовского университета",
+      "disciplines": [
+        "Психология",
+        "Социология (включая демографию и антропологию)",
+        "Медиа и коммуникации",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-05",
+      "submission_deadline": "2026-10-04",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-09-08",
+      "status": "past",
+      "sources": [
+        {
+          "source": "lcsr",
+          "source_name": "ЦенСИБ НИУ ВШЭ",
+          "url": "https://www.hse.ru/news/science/1198495805.html",
+          "published_date": "2026-09-07"
+        },
+        {
+          "source": "eusp",
+          "source_name": "ЕУСПб",
+          "url": "https://eusp.org/news/otkryt-priem-zayavok-na-konferenciyu-komorbidnoe-pole-30-socialnoe-blagopoluchie-zdorove-i-medicina-vo-mnozhestvennykh-kontekstakh",
+          "published_date": "2026-09-18"
+        },
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://lcsr.hse.ru/conference-medicine2026",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "202f5d477e82",
+      "title": "Междисциплинарная научная конференция «Коморбидное поле 3.0: социальное благополучие, здоровье и медицина во множественных контекстах»",
+      "organizer": "Центр сравнительных исследований социального благополучия Факультета социальных наук НИУ ВШЭ",
+      "disciplines": [
+        "Здравоохранение",
+        "Психология",
+        "Социология (включая демографию и антропологию)",
+        "Медиа и коммуникации"
+      ],
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-05",
+      "submission_deadline": "2026-10-04",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-08-05",
+      "status": "past",
+      "sources": [
+        {
+          "source": "lcsr",
+          "source_name": "ЦенСИБ НИУ ВШЭ",
+          "url": "https://lcsr.hse.ru/news/1186439389.html",
+          "published_date": "2026-08-04"
         }
       ]
     },
@@ -7305,6 +7335,36 @@ window.CONF_DATA = {
           "source_name": "МФТИ",
           "url": "https://mipt.ru/institute/events/viii-mezhdunarodnaya-nauchno-prakticheskaya-konferentsiya-iskusstvennyy-intellekt-v-nauke-obrazovani",
           "published_date": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "id": "7f846ac7afce",
+      "title": "Изображение и культ: сакральные образы в христианских традициях",
+      "organizer": "ИОН РАНХиГС, РГГУ и МАЭ РАН",
+      "disciplines": [
+        "История и археология",
+        "Филология и лингвистика",
+        "Философия, этика, религиоведение"
+      ],
+      "event_start": "2026-12-04",
+      "event_end": "2026-12-05",
+      "submission_deadline": "2026-11-01",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-09-16",
+      "status": "past",
+      "sources": [
+        {
+          "source": "ion_ranepa",
+          "source_name": "ИОН РАНХиГС",
+          "url": "https://ion.ranepa.ru/announcement/nauchnaya-konferentsiya-izobrazhenie-i-kult-sakralnye-obrazy-v-khristianskikh-traditsiyakh-proydet-4/",
+          "published_date": null
         }
       ]
     },
