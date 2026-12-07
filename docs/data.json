@@ -1,8 +1,8 @@
 {
   "version": "0.23.0",
-  "generated_at": "2026-12-06T03:04:48+00:00",
-  "crawled_at": "2026-12-06T03:02:34+00:00",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-07T03:01:54+00:00",
+  "crawled_at": "2026-12-07T03:01:34+00:00",
+  "today": "2026-12-07",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -788,40 +788,6 @@
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/vii-vserossiyskiy-demograficheskiy-forum-/",
           "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "bd3a9efac058",
-      "title": "Конференция по визуальным исследованиям истории и теории фотографии «После (пост)фотографии»",
-      "organizer": "Школа искусств и культурного наследия ЕУ",
-      "disciplines": [
-        "Медиа и коммуникации",
-        "Искусствоведение"
-      ],
-      "event_start": "2026-12-03",
-      "event_end": "2026-12-06",
-      "submission_deadline": "2026-09-20",
-      "location": "Европейский университет в Санкт-Петербурге",
-      "format": "очно",
-      "official_url": "https://eusp.org/projects/postfoto",
-      "confidence": 0.9,
-      "field_flags": [
-        "title",
-        "location",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "official_url"
-      ],
-      "first_seen": "2026-10-19",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "eusp",
-          "source_name": "ЕУСПб",
-          "url": "https://eusp.org/news/start-priema-zayavok-konferenciya-po-vizualnym-issledovaniyam-istorii-i-teorii-fotografii-posle-postfotografii",
-          "published_date": "2026-08-31"
         }
       ]
     },
@@ -5234,6 +5200,40 @@
           "source_name": "ИЛИ РАН",
           "url": "https://iling.spb.ru/conferences/2026/5002",
           "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "bd3a9efac058",
+      "title": "Конференция по визуальным исследованиям истории и теории фотографии «После (пост)фотографии»",
+      "organizer": "Школа искусств и культурного наследия ЕУ",
+      "disciplines": [
+        "Медиа и коммуникации",
+        "Искусствоведение"
+      ],
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-06",
+      "submission_deadline": "2026-09-20",
+      "location": "Европейский университет в Санкт-Петербурге",
+      "format": "очно",
+      "official_url": "https://eusp.org/projects/postfoto",
+      "confidence": 0.9,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-10-19",
+      "status": "past",
+      "sources": [
+        {
+          "source": "eusp",
+          "source_name": "ЕУСПб",
+          "url": "https://eusp.org/news/start-priema-zayavok-konferenciya-po-vizualnym-issledovaniyam-istorii-i-teorii-fotografii-posle-postfotografii",
+          "published_date": "2026-08-31"
         }
       ]
     },
