@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-08T03:04:09+00:00",
-  "crawled_at": "2026-12-08T03:02:25+00:00",
-  "today": "2026-12-08",
+  "generated_at": "2026-12-09T03:22:00+00:00",
+  "crawled_at": "2026-12-09T03:02:23+00:00",
+  "today": "2026-12-09",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -90,69 +90,6 @@ window.CONF_DATA = {
     }
   ],
   "conferences": [
-    {
-      "id": "7b9c18d75d2d",
-      "title": "Синяя экономика в Арктике",
-      "organizer": "МИЭП МГИМО и научный студенческий клуб «Арктика»",
-      "disciplines": [
-        "Экономика и менеджмент",
-        "Право",
-        "Политология и международные отношения (включая ГМУ)"
-      ],
-      "event_start": "2026-12-15",
-      "event_end": "2026-12-15",
-      "submission_deadline": "2026-12-08",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.917,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-29",
-      "status": "open",
-      "sources": [
-        {
-          "source": "mgimo_ann",
-          "source_name": "МГИМО",
-          "url": "https://mgimo.ru/about/news/announce/blue-economy-arctic-15-12-26/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "b778926b1f1d",
-      "title": "Студенческая конференция «Риски ESG-трансформации в странах БРИКС»",
-      "organizer": "MGIMO Goes Green",
-      "disciplines": [
-        "Экономика и менеджмент"
-      ],
-      "event_start": "2026-12-15",
-      "event_end": "2026-12-15",
-      "submission_deadline": "2026-12-08",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-25",
-      "status": "open",
-      "sources": [
-        {
-          "source": "mgimo_ann",
-          "source_name": "МГИМО",
-          "url": "https://mgimo.ru/about/news/announce/esg-brics-15-12-26/",
-          "published_date": null
-        }
-      ]
-    },
     {
       "id": "edcc0fbf2f71",
       "title": "Управление активами — 2026",
@@ -479,6 +416,35 @@ window.CONF_DATA = {
           "source": "inion",
           "source_name": "ИНИОН РАН",
           "url": "https://inion.ru/ru/about/news/vserossiiskaia-nauchnaia-konferentciia-p.p-semenov-tian-shanskii-kak-vydaiushchiisia-otechestvennyi-ekonomist-praktik-i/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "f9a1c29d6f4a",
+      "title": "III Всероссийская научная конференция «Африка. Деколонизация. Уроки истории и сценарии будущего»",
+      "organizer": "Институт научной информации по общественным наукам Российской академии наук",
+      "disciplines": [
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2027-02-18",
+      "event_end": "2027-02-18",
+      "submission_deadline": "2027-02-01",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": "https://forms.yandex.ru/u/6b0e86f149af479661d46228/",
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "inion",
+          "source_name": "ИНИОН РАН",
+          "url": "https://inion.ru/ru/about/news/iii-vserossiiskaia-konferentciia-afrika-dekolonizatciia-uroki-istorii-i-stcenarii-budushchego-informatcionnoe-pis-mo/",
           "published_date": null
         }
       ]
@@ -880,36 +846,6 @@ window.CONF_DATA = {
           "source": "ras_events",
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/ii-mezhdistsiplinarnaya-nauchnaya-konferentsiya-chemnet-/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "b3feed14146f",
-      "title": "Славянская взаимность в ХХ веке: К 80-летию проведения Славянского конгресса в Белграде в 1946 г.",
-      "organizer": "Санкт-Петербургский государственный университет",
-      "disciplines": [
-        "История и археология"
-      ],
-      "event_start": "2026-12-08",
-      "event_end": "2026-12-08",
-      "submission_deadline": "2026-10-18",
-      "location": "Санкт-Петербург",
-      "format": "гибрид",
-      "official_url": "reg.spbu.ru/slav_congress",
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "event_end",
-        "official_url"
-      ],
-      "first_seen": "2026-07-29",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "spbu_events",
-          "source_name": "СПбГУ",
-          "url": "https://events.spbu.ru/slav_congress",
           "published_date": null
         }
       ]
@@ -1424,6 +1360,69 @@ window.CONF_DATA = {
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/molodezhnaya-arkticheskaya-nauchnaya-sessiya",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "7b9c18d75d2d",
+      "title": "Синяя экономика в Арктике",
+      "organizer": "МИЭП МГИМО и научный студенческий клуб «Арктика»",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Право",
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2026-12-15",
+      "event_end": "2026-12-15",
+      "submission_deadline": "2026-12-08",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.917,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-29",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/blue-economy-arctic-15-12-26/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "b778926b1f1d",
+      "title": "Студенческая конференция «Риски ESG-трансформации в странах БРИКС»",
+      "organizer": "MGIMO Goes Green",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2026-12-15",
+      "event_end": "2026-12-15",
+      "submission_deadline": "2026-12-08",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-25",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/esg-brics-15-12-26/",
           "published_date": null
         }
       ]
@@ -6636,6 +6635,36 @@ window.CONF_DATA = {
           "source": "hse_conf",
           "source_name": "НИУ ВШЭ (конференции)",
           "url": "https://vysokovsky.hse.ru/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "b3feed14146f",
+      "title": "Славянская взаимность в ХХ веке: К 80-летию проведения Славянского конгресса в Белграде в 1946 г.",
+      "organizer": "Санкт-Петербургский государственный университет",
+      "disciplines": [
+        "История и археология"
+      ],
+      "event_start": "2026-12-08",
+      "event_end": "2026-12-08",
+      "submission_deadline": "2026-10-18",
+      "location": "Санкт-Петербург",
+      "format": "гибрид",
+      "official_url": "reg.spbu.ru/slav_congress",
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-07-29",
+      "status": "past",
+      "sources": [
+        {
+          "source": "spbu_events",
+          "source_name": "СПбГУ",
+          "url": "https://events.spbu.ru/slav_congress",
           "published_date": null
         }
       ]

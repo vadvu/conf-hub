@@ -23,7 +23,6 @@
 
 | дата | версия | полный? | crawl, мин | classify, мин | extract, мин | всего, мин |
 |---|---|---|---|---|---|---|
-| 2026-11-25 | 0.23.0 | — | 3.4 | 1.7 | 2.3 | 7.4 |
 | 2026-11-26 | 0.23.0 | — | 2.8 | 1.3 | 0.6 | 4.8 |
 | 2026-11-27 | 0.23.0 | — | 90.9 | 155.5 | 226.9 | 473.3 |
 | 2026-11-28 | 0.23.0 | — | 79.8 | 87.3 | 0.0 | 167.1 |
@@ -37,6 +36,7 @@
 | 2026-12-06 | 0.23.0 | — | 2.5 | 1.0 | 1.2 | 4.7 |
 | 2026-12-07 | 0.23.0 | — | 1.6 | 0.3 | 0.0 | 1.9 |
 | 2026-12-08 | 0.23.0 | — | 2.4 | 0.9 | 0.9 | 4.2 |
+| 2026-12-09 | 0.23.0 | — | 2.3 | 0.8 | 18.8 | 21.9 |
 
 ### Согласованность классификации (полные прогоны)
 
@@ -58,27 +58,27 @@
 
 ✓ — список получен; 0! — 0 новостей в списке (вероятна поломка селекторов); ERR — список не скачался; rbt — запрещено robots.txt; «—» — источник в этот день не краулился.
 
-| источник | 2026-11-25 | 2026-11-26 | 2026-11-27 | 2026-11-28 | 2026-11-29 | 2026-11-30 | 2026-12-01 | 2026-12-02 | 2026-12-03 | 2026-12-04 | 2026-12-05 | 2026-12-06 | 2026-12-07 | 2026-12-08 |
+| источник | 2026-11-26 | 2026-11-27 | 2026-11-28 | 2026-11-29 | 2026-11-30 | 2026-12-01 | 2026-12-02 | 2026-12-03 | 2026-12-04 | 2026-12-05 | 2026-12-06 | 2026-12-07 | 2026-12-08 | 2026-12-09 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | *версия* | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 | 0.23.0 |
-| [ЕУСПб](https://eusp.org/news) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [НИУ ВШЭ](https://www.hse.ru/news/announcements/scientific_actions/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [НИУ ВШЭ (конференции)](https://www.hse.ru/science/HSEconf) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [ИКСА РАН](https://www.iccaras.ru/meropriyatiya.html) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [ИЭА РАН](https://iea-ras.ru/?cat=56) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [ИЛИ РАН](https://iling.spb.ru/conferences) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [ИНИОН РАН](https://inion.ru/ru/about/news/?category=4) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [ИОН РАНХиГС](https://ion.ranepa.ru/announcement/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | 0! | 0! | ✓ |
-| [ИТМО](https://news.itmo.ru/ru/events/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | 0! | 0! |
-| [ЦенСИБ НИУ ВШЭ](https://lcsr.hse.ru/news/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [МГИМО](https://mgimo.ru/about/news/announce/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [МФТИ](https://mipt.ru/institute/events) | ✓ | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR |
-| [МГУ](https://msu.ru/science/allevents.html) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [НИУ ВШЭ (Пермь)](https://perm.hse.ru/news/announcements/scientific_actions/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [РАН](https://new.ras.ru/press-center/events-additional/) | ✓ | ✓ | ✓ | ✓ | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ✓ | ✓ | ✓ |
+| [ЕУСПб](https://eusp.org/news) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [НИУ ВШЭ](https://www.hse.ru/news/announcements/scientific_actions/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [НИУ ВШЭ (конференции)](https://www.hse.ru/science/HSEconf) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [ИКСА РАН](https://www.iccaras.ru/meropriyatiya.html) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [ИЭА РАН](https://iea-ras.ru/?cat=56) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [ИЛИ РАН](https://iling.spb.ru/conferences) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [ИНИОН РАН](https://inion.ru/ru/about/news/?category=4) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [ИОН РАНХиГС](https://ion.ranepa.ru/announcement/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | 0! | 0! | ✓ | ✓ |
+| [ИТМО](https://news.itmo.ru/ru/events/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | 0! | 0! | 0! |
+| [ЦенСИБ НИУ ВШЭ](https://lcsr.hse.ru/news/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [МГИМО](https://mgimo.ru/about/news/announce/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [МФТИ](https://mipt.ru/institute/events) | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR |
+| [МГУ](https://msu.ru/science/allevents.html) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [НИУ ВШЭ (Пермь)](https://perm.hse.ru/news/announcements/scientific_actions/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [РАН](https://new.ras.ru/press-center/events-additional/) | ✓ | ✓ | ✓ | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ✓ | ✓ | ✓ | ✓ |
 | [РГГУ](https://www.rsuh.ru/anons/) | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR | ERR |
-| [Социологический институт РАН](https://socinst.ru/events) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [НИУ ВШЭ (СПб)](https://spb.hse.ru/announcements/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [СПбГУ](https://events.spbu.ru/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [ТГУ](https://news.tsu.ru/calendar-of-events/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
-| [УрФУ](https://urfu.ru/get-news/ru/news/?cols=3&pid=53%2C11367%2C30302&categories=1%2C10%2C12%2C130%2C155%2C2%2C212%2C232%2C27%2C277%2C3%2C329%2C33%2C380%2C381%2C4%2C5%2C52%2C6%2C8%2C9%2C90%2C93%2C96&fullmode=1&offset=0&rows=100&selected=0&page=54&show_categories=1) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ |
+| [Социологический институт РАН](https://socinst.ru/events) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [НИУ ВШЭ (СПб)](https://spb.hse.ru/announcements/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [СПбГУ](https://events.spbu.ru/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [ТГУ](https://news.tsu.ru/calendar-of-events/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
+| [УрФУ](https://urfu.ru/get-news/ru/news/?cols=3&pid=53%2C11367%2C30302&categories=1%2C10%2C12%2C130%2C155%2C2%2C212%2C232%2C27%2C277%2C3%2C329%2C33%2C380%2C381%2C4%2C5%2C52%2C6%2C8%2C9%2C90%2C93%2C96&fullmode=1&offset=0&rows=100&selected=0&page=54&show_categories=1) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ERR | ✓ | ✓ | ✓ | ✓ |
