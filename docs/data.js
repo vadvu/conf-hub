@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-09T03:22:00+00:00",
-  "crawled_at": "2026-12-09T03:02:23+00:00",
-  "today": "2026-12-09",
+  "generated_at": "2026-12-10T03:14:22+00:00",
+  "crawled_at": "2026-12-10T03:13:15+00:00",
+  "today": "2026-12-10",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -90,36 +90,6 @@ window.CONF_DATA = {
     }
   ],
   "conferences": [
-    {
-      "id": "edcc0fbf2f71",
-      "title": "Управление активами — 2026",
-      "organizer": "кафедра управления активами Факультета международных экономических отношений МГИМО",
-      "disciplines": [
-        "Экономика и менеджмент"
-      ],
-      "event_start": "2026-12-09",
-      "event_end": "2026-12-09",
-      "submission_deadline": "2026-12-09",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "location",
-        "submission_deadline"
-      ],
-      "first_seen": "2026-11-25",
-      "status": "open",
-      "sources": [
-        {
-          "source": "mgimo_ann",
-          "source_name": "МГИМО",
-          "url": "https://mgimo.ru/about/news/announce/am-2026/",
-          "published_date": null
-        }
-      ]
-    },
     {
       "id": "f69c9c8b48c7",
       "title": "III Международная научная конференция по истории народного хозяйства и экономических учений «Модели регулирования экономики в мировой теории и практике»",
@@ -728,36 +698,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "9cdd235c4412",
-      "title": "VII Всероссийский демографический форум",
-      "organizer": "Институт социальной демографии ФНИСЦ РАН, Научный совет РАН «Демографическое развитие и демографическая политика Российской Федерации»",
-      "disciplines": [
-        "Социология (включая демографию и антропологию)"
-      ],
-      "event_start": "2026-12-08",
-      "event_end": "2026-12-09",
-      "submission_deadline": "2026-09-15",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": "https://forms.yandex.ru/u/6a50a696eb61467ec7d044e1",
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-10-23",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "ras_events",
-          "source_name": "РАН",
-          "url": "https://new.ras.ru/press-center/events-additional/vii-vserossiyskiy-demograficheskiy-forum-/",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "d7e9c3efe6ef",
       "title": "Четвертый международный Петербургский исторический форум",
       "organizer": "Санкт-Петербургский государственный университет",
@@ -878,37 +818,6 @@ window.CONF_DATA = {
           "source_name": "МФТИ",
           "url": "https://mipt.ru/institute/events/priem-tezisov-na-konferentsiyu-mian-fields-and-strings-2026",
           "published_date": "2026-10-26"
-        }
-      ]
-    },
-    {
-      "id": "795e8ec2aca9",
-      "title": "XIII Международная научная конференция «Культура и общество: новые тенденции в социальной и кросс-культурной психологии»",
-      "organizer": "Центр социокультурных исследований НИУ ВШЭ",
-      "disciplines": [
-        "Психология",
-        "Социология (включая демографию и антропологию)"
-      ],
-      "event_start": "2026-12-08",
-      "event_end": "2026-12-09",
-      "submission_deadline": "2026-11-01",
-      "location": null,
-      "format": "онлайн",
-      "official_url": "https://forms.yandex.ru/u/650180046938723b838ab58c/",
-      "confidence": 0.983,
-      "field_flags": [
-        "title",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-10-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "hse_conf",
-          "source_name": "НИУ ВШЭ (конференции)",
-          "url": "https://scr.hse.ru/announcements/1205756691.html",
-          "published_date": null
         }
       ]
     },
@@ -1089,34 +998,6 @@ window.CONF_DATA = {
           "source": "msu_events",
           "source_name": "МГУ",
           "url": "https://conf.msu.ru/rus/event/10748/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "ba3ca4e39f9a",
-      "title": "Искусство памяти",
-      "organizer": "Научно-учебная лаборатория трансцендентальной философии НИУ ВШЭ и Сектор философии культуры ИФ РАН",
-      "disciplines": [
-        "Философия, этика, религиоведение"
-      ],
-      "event_start": "2026-12-09",
-      "event_end": "2026-12-09",
-      "submission_deadline": "2026-11-20",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-11-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "hse_conf",
-          "source_name": "НИУ ВШЭ (конференции)",
-          "url": "https://hum.hse.ru/transcendental/announcements/1214100361.html",
           "published_date": null
         }
       ]
@@ -5028,6 +4909,36 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "9cdd235c4412",
+      "title": "VII Всероссийский демографический форум",
+      "organizer": "Институт социальной демографии ФНИСЦ РАН, Научный совет РАН «Демографическое развитие и демографическая политика Российской Федерации»",
+      "disciplines": [
+        "Социология (включая демографию и антропологию)"
+      ],
+      "event_start": "2026-12-08",
+      "event_end": "2026-12-09",
+      "submission_deadline": "2026-09-15",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": "https://forms.yandex.ru/u/6a50a696eb61467ec7d044e1",
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-10-23",
+      "status": "past",
+      "sources": [
+        {
+          "source": "ras_events",
+          "source_name": "РАН",
+          "url": "https://new.ras.ru/press-center/events-additional/vii-vserossiyskiy-demograficheskiy-forum-/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "f6c71f3455dc",
       "title": "Четвертые Новиковские чтения: Феномен текста в современном гуманитарном знании: границы понятия",
       "organizer": "ИНИОН РАН",
@@ -7398,6 +7309,37 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "795e8ec2aca9",
+      "title": "XIII Международная научная конференция «Культура и общество: новые тенденции в социальной и кросс-культурной психологии»",
+      "organizer": "Центр социокультурных исследований НИУ ВШЭ",
+      "disciplines": [
+        "Психология",
+        "Социология (включая демографию и антропологию)"
+      ],
+      "event_start": "2026-12-08",
+      "event_end": "2026-12-09",
+      "submission_deadline": "2026-11-01",
+      "location": null,
+      "format": "онлайн",
+      "official_url": "https://forms.yandex.ru/u/650180046938723b838ab58c/",
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-10-03",
+      "status": "past",
+      "sources": [
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://scr.hse.ru/announcements/1205756691.html",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "997337512948",
       "title": "XI Международная научная конференция «Конвергентные когнитивно-информационные технологии»",
       "organizer": "Московский государственный университет имени М.В. Ломоносова",
@@ -8225,6 +8167,34 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "ba3ca4e39f9a",
+      "title": "Искусство памяти",
+      "organizer": "Научно-учебная лаборатория трансцендентальной философии НИУ ВШЭ и Сектор философии культуры ИФ РАН",
+      "disciplines": [
+        "Философия, этика, религиоведение"
+      ],
+      "event_start": "2026-12-09",
+      "event_end": "2026-12-09",
+      "submission_deadline": "2026-11-20",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-11-03",
+      "status": "past",
+      "sources": [
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://hum.hse.ru/transcendental/announcements/1214100361.html",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "9d3dc42caa27",
       "title": "Физическая культура и спорт в системе образования: инновации и перспективы развития",
       "organizer": "Санкт-Петербургский государственный университет",
@@ -8280,6 +8250,36 @@ window.CONF_DATA = {
           "source": "rsuh",
           "source_name": "РГГУ",
           "url": "https://www.rsuh.ru/anons/ot-perestroyki-do-sovremennosti-v-rggu-obsudyat-novye-podkhody-k-izucheniyu-istorii-rossii/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "edcc0fbf2f71",
+      "title": "Управление активами — 2026",
+      "organizer": "кафедра управления активами Факультета международных экономических отношений МГИМО",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2026-12-09",
+      "event_end": "2026-12-09",
+      "submission_deadline": "2026-12-09",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-11-25",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/am-2026/",
           "published_date": null
         }
       ]
