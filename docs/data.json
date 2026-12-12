@@ -1,8 +1,8 @@
 {
   "version": "0.23.0",
-  "generated_at": "2026-12-11T05:31:44+00:00",
-  "crawled_at": "2026-12-11T04:03:59+00:00",
-  "today": "2026-12-11",
+  "generated_at": "2026-12-12T05:22:24+00:00",
+  "crawled_at": "2026-12-12T04:21:11+00:00",
+  "today": "2026-12-12",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -822,36 +822,6 @@
       ]
     },
     {
-      "id": "2c35f2a843a3",
-      "title": "Всероссийская научная конференция «Цифровизация общества: трансформация повседневных практик и исследовательских перспектив»",
-      "organizer": "Институт статистических исследований и экономики знаний НИУ ВШЭ",
-      "disciplines": [
-        "Экономика и менеджмент",
-        "Образование",
-        "Социология (включая демографию и антропологию)"
-      ],
-      "event_start": "2026-12-10",
-      "event_end": "2026-12-11",
-      "submission_deadline": "2026-11-05",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-09-30",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "hse_conf",
-          "source_name": "НИУ ВШЭ (конференции)",
-          "url": "https://issek.hse.ru/announcements/1204749257.html",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "dbd2e2a4f23c",
       "title": "Алешинские чтения - 2026. Реальность и иллюзии в философии и литературе",
       "organizer": "Философский факультет",
@@ -879,37 +849,6 @@
           "source": "rsuh",
           "source_name": "РГГУ",
           "url": "https://www.rsuh.ru/anons/konferentsiya-aleshinskie-chteniya-2026-realnost-i-illyuzii-v-filosofii-i-literature/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "3b82184edb6f",
-      "title": "Философия в XXI веке: новые стратегии философского поиска",
-      "organizer": "Совет молодых ученых философского факультета МГУ имени М.В. Ломоносова",
-      "disciplines": [
-        "Философия, этика, религиоведение"
-      ],
-      "event_start": "2026-12-07",
-      "event_end": "2026-12-11",
-      "submission_deadline": "2026-11-15",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": "https://vk.com/smu_xxi",
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-10-20",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "msu_events",
-          "source_name": "МГУ",
-          "url": "https://conf.msu.ru/rus/event/10747/",
           "published_date": null
         }
       ]
@@ -973,34 +912,6 @@
       ]
     },
     {
-      "id": "e8b7cb9394bc",
-      "title": "Международная научная конференция «Битва за Москву — пролог Великой Победы» к 85-летию Московской битвы",
-      "organizer": "Институт научной информации по общественным наукам Российской академии наук",
-      "disciplines": [
-        "История и археология"
-      ],
-      "event_start": "2026-12-11",
-      "event_end": "2026-12-11",
-      "submission_deadline": "2026-11-20",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "title"
-      ],
-      "first_seen": "2026-11-21",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "inion",
-          "source_name": "ИНИОН РАН",
-          "url": "https://inion.ru/ru/about/news/mezhdunarodnaia-nauchnaia-konferentciia-bitva-za-moskvu-prolog-velikoi-pobedy-k-85-letiiu-moskovskoi-bitvy-anons/",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "dba8b7acdeee",
       "title": "Медиаправо – 2026",
       "organizer": "Международный научно-образовательный центр «Кафедра ЮНЕСКО по авторскому праву, смежным, культурным и информационным правам» НИУ ВШЭ",
@@ -1026,38 +937,6 @@
           "source": "hse_ann_sci",
           "source_name": "НИУ ВШЭ",
           "url": "https://www.hse.ru/unesco/announcements/1172055508.html",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "8170975f25a0",
-      "title": "VII Всероссийская конференция молодых ученых-лингвистов «Традиционное и новое: проблемы и перспективы лингвистики и лингводидактики в условиях культурного взаимодействия»",
-      "organizer": "Кафедра иностранных языков и лингводидактики Санкт-Петербургского государственного университета",
-      "disciplines": [
-        "Образование",
-        "Филология и лингвистика"
-      ],
-      "event_start": "2026-12-09",
-      "event_end": "2026-12-11",
-      "submission_deadline": "2026-11-25",
-      "location": "Санкт-Петербург",
-      "format": "гибрид",
-      "official_url": "https://events.spbu.ru/konferenciya-molodyh-uchenyh-lingvistov",
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-09-17",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "spbu_events",
-          "source_name": "СПбГУ",
-          "url": "https://events.spbu.ru/konferenciya-molodyh-uchenyh-lingvistov",
           "published_date": null
         }
       ]
@@ -7534,6 +7413,36 @@
       ]
     },
     {
+      "id": "2c35f2a843a3",
+      "title": "Всероссийская научная конференция «Цифровизация общества: трансформация повседневных практик и исследовательских перспектив»",
+      "organizer": "Институт статистических исследований и экономики знаний НИУ ВШЭ",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Образование",
+        "Социология (включая демографию и антропологию)"
+      ],
+      "event_start": "2026-12-10",
+      "event_end": "2026-12-11",
+      "submission_deadline": "2026-11-05",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-09-30",
+      "status": "past",
+      "sources": [
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://issek.hse.ru/announcements/1204749257.html",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "a2ac84a99d9e",
       "title": "V Oeconomicus Forum",
       "organizer": "Экономический клуб Oeconomicus им. А.В.Макаренко и факультет МЭО при поддержке Эндаумента МГИМО",
@@ -7930,6 +7839,37 @@
       ]
     },
     {
+      "id": "3b82184edb6f",
+      "title": "Философия в XXI веке: новые стратегии философского поиска",
+      "organizer": "Совет молодых ученых философского факультета МГУ имени М.В. Ломоносова",
+      "disciplines": [
+        "Философия, этика, религиоведение"
+      ],
+      "event_start": "2026-12-07",
+      "event_end": "2026-12-11",
+      "submission_deadline": "2026-11-15",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": "https://vk.com/smu_xxi",
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-10-20",
+      "status": "past",
+      "sources": [
+        {
+          "source": "msu_events",
+          "source_name": "МГУ",
+          "url": "https://conf.msu.ru/rus/event/10747/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "63ff6b810421",
       "title": "Тринадцатая международная научно-практическая конференция «Бизнес-психология: теория и практика»",
       "organizer": "Не указано",
@@ -8195,6 +8135,34 @@
       ]
     },
     {
+      "id": "e8b7cb9394bc",
+      "title": "Международная научная конференция «Битва за Москву — пролог Великой Победы» к 85-летию Московской битвы",
+      "organizer": "Институт научной информации по общественным наукам Российской академии наук",
+      "disciplines": [
+        "История и археология"
+      ],
+      "event_start": "2026-12-11",
+      "event_end": "2026-12-11",
+      "submission_deadline": "2026-11-20",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title"
+      ],
+      "first_seen": "2026-11-21",
+      "status": "past",
+      "sources": [
+        {
+          "source": "inion",
+          "source_name": "ИНИОН РАН",
+          "url": "https://inion.ru/ru/about/news/mezhdunarodnaia-nauchnaia-konferentciia-bitva-za-moskvu-prolog-velikoi-pobedy-k-85-letiiu-moskovskoi-bitvy-anons/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "9d3dc42caa27",
       "title": "Физическая культура и спорт в системе образования: инновации и перспективы развития",
       "organizer": "Санкт-Петербургский государственный университет",
@@ -8250,6 +8218,38 @@
           "source": "rsuh",
           "source_name": "РГГУ",
           "url": "https://www.rsuh.ru/anons/ot-perestroyki-do-sovremennosti-v-rggu-obsudyat-novye-podkhody-k-izucheniyu-istorii-rossii/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "8170975f25a0",
+      "title": "VII Всероссийская конференция молодых ученых-лингвистов «Традиционное и новое: проблемы и перспективы лингвистики и лингводидактики в условиях культурного взаимодействия»",
+      "organizer": "Кафедра иностранных языков и лингводидактики Санкт-Петербургского государственного университета",
+      "disciplines": [
+        "Образование",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2026-12-09",
+      "event_end": "2026-12-11",
+      "submission_deadline": "2026-11-25",
+      "location": "Санкт-Петербург",
+      "format": "гибрид",
+      "official_url": "https://events.spbu.ru/konferenciya-molodyh-uchenyh-lingvistov",
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-09-17",
+      "status": "past",
+      "sources": [
+        {
+          "source": "spbu_events",
+          "source_name": "СПбГУ",
+          "url": "https://events.spbu.ru/konferenciya-molodyh-uchenyh-lingvistov",
           "published_date": null
         }
       ]
