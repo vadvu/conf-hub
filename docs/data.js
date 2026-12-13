@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-12T05:22:24+00:00",
-  "crawled_at": "2026-12-12T04:21:11+00:00",
-  "today": "2026-12-12",
+  "generated_at": "2026-12-13T03:01:55+00:00",
+  "crawled_at": "2026-12-13T03:01:38+00:00",
+  "today": "2026-12-13",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -663,37 +663,6 @@ window.CONF_DATA = {
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/ii-mezhdunarodnaya-nauchnaya-konferentsiya-sudba-arkheologii-v-1930-e-gody-uchrezhdeniya-i-sotrudnik/",
           "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "94fc9142b2a1",
-      "title": "Республиканизм: теория, история, современные практики",
-      "organizer": "Центр Res Publica Европейского университета в Санкт-Петербурге",
-      "disciplines": [
-        "Философия, этика, религиоведение"
-      ],
-      "event_start": "2026-12-11",
-      "event_end": "2026-12-12",
-      "submission_deadline": "2026-09-13",
-      "location": "Санкт-Петербург",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-07-13",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "eusp",
-          "source_name": "ЕУСПб",
-          "url": "https://eusp.org/news/start-priema-zayavok-konferenciya-respublikanizm-teoriya-istoriya-sovremennye-praktiki",
-          "published_date": "2026-07-08"
         }
       ]
     },
@@ -4504,6 +4473,37 @@ window.CONF_DATA = {
           "source_name": "НИУ ВШЭ",
           "url": "https://hist.hse.ru/announcements/1175799981.html",
           "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "94fc9142b2a1",
+      "title": "Республиканизм: теория, история, современные практики",
+      "organizer": "Центр Res Publica Европейского университета в Санкт-Петербурге",
+      "disciplines": [
+        "Философия, этика, религиоведение"
+      ],
+      "event_start": "2026-12-11",
+      "event_end": "2026-12-12",
+      "submission_deadline": "2026-09-13",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-07-13",
+      "status": "past",
+      "sources": [
+        {
+          "source": "eusp",
+          "source_name": "ЕУСПб",
+          "url": "https://eusp.org/news/start-priema-zayavok-konferenciya-respublikanizm-teoriya-istoriya-sovremennye-praktiki",
+          "published_date": "2026-07-08"
         }
       ]
     },
