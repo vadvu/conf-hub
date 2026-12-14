@@ -1,8 +1,8 @@
 {
   "version": "0.23.0",
-  "generated_at": "2026-12-13T03:01:55+00:00",
-  "crawled_at": "2026-12-13T03:01:38+00:00",
-  "today": "2026-12-13",
+  "generated_at": "2026-12-14T03:01:26+00:00",
+  "crawled_at": "2026-12-14T03:01:25+00:00",
+  "today": "2026-12-14",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -756,37 +756,6 @@
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/ii-mezhdistsiplinarnaya-nauchnaya-konferentsiya-chemnet-/",
           "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "88d7f1e481bc",
-      "title": "Fields and Strings 2026",
-      "organizer": "Математический институт им. М. А. Стеклова РАН",
-      "disciplines": [
-        "Математика",
-        "Физика"
-      ],
-      "event_start": "2026-12-07",
-      "event_end": "2026-12-13",
-      "submission_deadline": "2026-11-01",
-      "location": null,
-      "format": null,
-      "official_url": null,
-      "confidence": 0.95,
-      "field_flags": [
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-10-27",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "mipt_events",
-          "source_name": "МФТИ",
-          "url": "https://mipt.ru/institute/events/priem-tezisov-na-konferentsiyu-mian-fields-and-strings-2026",
-          "published_date": "2026-10-26"
         }
       ]
     },
@@ -7154,6 +7123,37 @@
           "source_name": "ИОН РАНХиГС",
           "url": "https://ion.ranepa.ru/announcement/nauchnaya-konferentsiya-izobrazhenie-i-kult-sakralnye-obrazy-v-khristianskikh-traditsiyakh-proydet-4/",
           "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "88d7f1e481bc",
+      "title": "Fields and Strings 2026",
+      "organizer": "Математический институт им. М. А. Стеклова РАН",
+      "disciplines": [
+        "Математика",
+        "Физика"
+      ],
+      "event_start": "2026-12-07",
+      "event_end": "2026-12-13",
+      "submission_deadline": "2026-11-01",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-10-27",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mipt_events",
+          "source_name": "МФТИ",
+          "url": "https://mipt.ru/institute/events/priem-tezisov-na-konferentsiyu-mian-fields-and-strings-2026",
+          "published_date": "2026-10-26"
         }
       ]
     },
