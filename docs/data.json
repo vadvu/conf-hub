@@ -1,8 +1,8 @@
 {
   "version": "0.23.0",
-  "generated_at": "2026-12-15T03:03:44+00:00",
-  "crawled_at": "2026-12-15T03:02:08+00:00",
-  "today": "2026-12-15",
+  "generated_at": "2026-12-16T03:03:38+00:00",
+  "crawled_at": "2026-12-16T03:02:27+00:00",
+  "today": "2026-12-16",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -90,39 +90,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "f69c9c8b48c7",
-      "title": "III Международная научная конференция по истории народного хозяйства и экономических учений «Модели регулирования экономики в мировой теории и практике»",
-      "organizer": "Кафедра истории народного хозяйства и экономических учений экономического факультета МГУ имени М.В. Ломоносова",
-      "disciplines": [
-        "Экономика и менеджмент"
-      ],
-      "event_start": "2027-02-16",
-      "event_end": "2027-02-17",
-      "submission_deadline": "2026-12-15",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "organizer",
-        "location",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-07-13",
-      "status": "open",
-      "sources": [
-        {
-          "source": "msu_events",
-          "source_name": "МГУ",
-          "url": "https://conf.msu.ru/rus/event/10349/",
-          "published_date": null
-        }
-      ]
-    },
     {
       "id": "205ee2fa6d70",
       "title": "XXV Зимняя школа по механике сплошных сред",
@@ -324,6 +291,36 @@
           "source_name": "ЕУСПб",
           "url": "https://eusp.org/news/start-priema-zayavok-konferenciya-obschee-mesto-teoriya-i-praktika-pablik-arta",
           "published_date": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "id": "895cd0ad3665",
+      "title": "XXI Конференция молодых учёных, аспирантов и студентов ИФХЭ РАН «Физикохимия – 2027»",
+      "organizer": "Институт физической химии и электрохимии им. А.Н. Фрумкина РАН",
+      "disciplines": [
+        "Физика",
+        "Химия"
+      ],
+      "event_start": "2027-02-15",
+      "event_end": "2027-02-19",
+      "submission_deadline": "2027-01-25",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-16",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ras_events",
+          "source_name": "РАН",
+          "url": "https://new.ras.ru/press-center/events-additional/xxi-konferentsiya-molodykh-uchyenykh-aspirantov-i-studentov-ifkhe-ran-fizikokhimiya-2027/",
+          "published_date": null
         }
       ]
     },
@@ -850,36 +847,6 @@
       ]
     },
     {
-      "id": "dba8b7acdeee",
-      "title": "Медиаправо – 2026",
-      "organizer": "Международный научно-образовательный центр «Кафедра ЮНЕСКО по авторскому праву, смежным, культурным и информационным правам» НИУ ВШЭ",
-      "disciplines": [
-        "Право",
-        "Медиа и коммуникации"
-      ],
-      "event_start": "2026-12-14",
-      "event_end": "2026-12-15",
-      "submission_deadline": "2026-11-20",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "disciplines"
-      ],
-      "first_seen": "2026-07-13",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "hse_ann_sci",
-          "source_name": "НИУ ВШЭ",
-          "url": "https://www.hse.ru/unesco/announcements/1172055508.html",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "2348f4f6c593",
       "title": "Х Чтения памяти В.Т. Лисовского «Молодежь как субъект социальных отношений: от мировоззренческих установок к деятельности»",
       "organizer": "Научный совет «Демографическое развитие и демографическая политика Российской Федерации» Федеральный научно-исследовательский социологический центр Российской академии наук Координационный центр развития кадрового потенциала в области демографии Санкт-Петербургский центр развития кадрового потенциала в области демографии",
@@ -1033,64 +1000,34 @@
       ]
     },
     {
-      "id": "7b9c18d75d2d",
-      "title": "Синяя экономика в Арктике",
-      "organizer": "МИЭП МГИМО и научный студенческий клуб «Арктика»",
-      "disciplines": [
-        "Экономика и менеджмент",
-        "Право",
-        "Политология и международные отношения (включая ГМУ)"
-      ],
-      "event_start": "2026-12-15",
-      "event_end": "2026-12-15",
-      "submission_deadline": "2026-12-08",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.917,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-29",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "mgimo_ann",
-          "source_name": "МГИМО",
-          "url": "https://mgimo.ru/about/news/announce/blue-economy-arctic-15-12-26/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "b778926b1f1d",
-      "title": "Студенческая конференция «Риски ESG-трансформации в странах БРИКС»",
-      "organizer": "MGIMO Goes Green",
+      "id": "f69c9c8b48c7",
+      "title": "III Международная научная конференция по истории народного хозяйства и экономических учений «Модели регулирования экономики в мировой теории и практике»",
+      "organizer": "Кафедра истории народного хозяйства и экономических учений экономического факультета МГУ имени М.В. Ломоносова",
       "disciplines": [
         "Экономика и менеджмент"
       ],
-      "event_start": "2026-12-15",
-      "event_end": "2026-12-15",
-      "submission_deadline": "2026-12-08",
+      "event_start": "2027-02-16",
+      "event_end": "2027-02-17",
+      "submission_deadline": "2026-12-15",
       "location": "Москва",
       "format": "гибрид",
       "official_url": null,
       "confidence": 0.933,
       "field_flags": [
+        "title",
         "organizer",
         "location",
         "disciplines",
-        "format"
+        "format",
+        "official_url"
       ],
-      "first_seen": "2026-11-25",
+      "first_seen": "2026-07-13",
       "status": "closed",
       "sources": [
         {
-          "source": "mgimo_ann",
-          "source_name": "МГИМО",
-          "url": "https://mgimo.ru/about/news/announce/esg-brics-15-12-26/",
+          "source": "msu_events",
+          "source_name": "МГУ",
+          "url": "https://conf.msu.ru/rus/event/10349/",
           "published_date": null
         }
       ]
@@ -8163,6 +8100,36 @@
       ]
     },
     {
+      "id": "dba8b7acdeee",
+      "title": "Медиаправо – 2026",
+      "organizer": "Международный научно-образовательный центр «Кафедра ЮНЕСКО по авторскому праву, смежным, культурным и информационным правам» НИУ ВШЭ",
+      "disciplines": [
+        "Право",
+        "Медиа и коммуникации"
+      ],
+      "event_start": "2026-12-14",
+      "event_end": "2026-12-15",
+      "submission_deadline": "2026-11-20",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-07-13",
+      "status": "past",
+      "sources": [
+        {
+          "source": "hse_ann_sci",
+          "source_name": "НИУ ВШЭ",
+          "url": "https://www.hse.ru/unesco/announcements/1172055508.html",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "9d3dc42caa27",
       "title": "Физическая культура и спорт в системе образования: инновации и перспективы развития",
       "organizer": "Санкт-Петербургский государственный университет",
@@ -8250,6 +8217,69 @@
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/konferenciya-molodyh-uchenyh-lingvistov",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "7b9c18d75d2d",
+      "title": "Синяя экономика в Арктике",
+      "organizer": "МИЭП МГИМО и научный студенческий клуб «Арктика»",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Право",
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2026-12-15",
+      "event_end": "2026-12-15",
+      "submission_deadline": "2026-12-08",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.917,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-29",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/blue-economy-arctic-15-12-26/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "b778926b1f1d",
+      "title": "Студенческая конференция «Риски ESG-трансформации в странах БРИКС»",
+      "organizer": "MGIMO Goes Green",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2026-12-15",
+      "event_end": "2026-12-15",
+      "submission_deadline": "2026-12-08",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-25",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/esg-brics-15-12-26/",
           "published_date": null
         }
       ]
