@@ -1,8 +1,8 @@
 {
   "version": "0.23.0",
-  "generated_at": "2026-12-16T03:03:38+00:00",
-  "crawled_at": "2026-12-16T03:02:27+00:00",
-  "today": "2026-12-16",
+  "generated_at": "2026-12-17T03:07:45+00:00",
+  "crawled_at": "2026-12-17T03:07:07+00:00",
+  "today": "2026-12-17",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -935,35 +935,6 @@
           "source": "perm_ann_sci",
           "source_name": "НИУ ВШЭ (Пермь)",
           "url": "https://perm.hse.ru/lyubimov/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "aa7f914ae4b9",
-      "title": "Налоги в меняющемся мире: национальный суверенитет и глобальная повестка",
-      "organizer": "кафедра учета, статистики и аудита Факультета международных экономических отношений при организационной поддержке Совета молодых ученых",
-      "disciplines": [
-        "Экономика и менеджмент"
-      ],
-      "event_start": "2026-12-16",
-      "event_end": "2026-12-16",
-      "submission_deadline": "2026-12-04",
-      "location": null,
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "official_url"
-      ],
-      "first_seen": "2026-12-06",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "mgimo_ann",
-          "source_name": "МГИМО",
-          "url": "https://mgimo.ru/about/news/announce/taxation-changing-world-16-12-26/",
           "published_date": null
         }
       ]
@@ -8217,6 +8188,35 @@
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/konferenciya-molodyh-uchenyh-lingvistov",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "aa7f914ae4b9",
+      "title": "Налоги в меняющемся мире: национальный суверенитет и глобальная повестка",
+      "organizer": "кафедра учета, статистики и аудита Факультета международных экономических отношений при организационной поддержке Совета молодых ученых",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2026-12-16",
+      "event_end": "2026-12-16",
+      "submission_deadline": "2026-12-04",
+      "location": null,
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "official_url"
+      ],
+      "first_seen": "2026-12-06",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/taxation-changing-world-16-12-26/",
           "published_date": null
         }
       ]
