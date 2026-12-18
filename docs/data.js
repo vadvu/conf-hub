@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-17T03:07:45+00:00",
-  "crawled_at": "2026-12-17T03:07:07+00:00",
-  "today": "2026-12-17",
+  "generated_at": "2026-12-18T03:03:58+00:00",
+  "crawled_at": "2026-12-18T03:02:22+00:00",
+  "today": "2026-12-18",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -473,6 +473,35 @@ window.CONF_DATA = {
           "source": "msu_events",
           "source_name": "МГУ",
           "url": "https://conf.msu.ru/rus/event/10531/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "79499e49fcd3",
+      "title": "Комаровские чтения",
+      "organizer": "Федеральный научный центр биоразнообразия наземной биоты Восточной Азии Дальневосточного отделения Российской академии наук",
+      "disciplines": [
+        "Биология"
+      ],
+      "event_start": "2027-03-11",
+      "event_end": "2027-03-11",
+      "submission_deadline": "2027-03-01",
+      "location": "Владивосток",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.917,
+      "field_flags": [
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-18",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ras_events",
+          "source_name": "РАН",
+          "url": "https://new.ras.ru/press-center/events-additional/lxxx-komarovskie-chteniya/",
           "published_date": null
         }
       ]
@@ -1298,6 +1327,35 @@ window.CONF_DATA = {
           "source": "hse_conf",
           "source_name": "НИУ ВШЭ (конференции)",
           "url": "https://cmd.hse.ru/media/confstrategiakadry/2026/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "ab59d696e0e9",
+      "title": "Международная конференция «Теории и практики искусства и дизайна: социокультурные, экономические и политические контексты»",
+      "organizer": "Школа дизайна и Аспирантская школа по искусству и дизайну НИУ ВШЭ",
+      "disciplines": [
+        "Искусствоведение"
+      ],
+      "event_start": "2026-04-09",
+      "event_end": "2026-04-10",
+      "submission_deadline": "2026-02-20",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-18",
+      "status": "past",
+      "sources": [
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://design.hse.ru/news/6072",
           "published_date": null
         }
       ]
