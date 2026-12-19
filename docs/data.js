@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-18T03:03:58+00:00",
-  "crawled_at": "2026-12-18T03:02:22+00:00",
-  "today": "2026-12-18",
+  "generated_at": "2026-12-19T05:13:44+00:00",
+  "crawled_at": "2026-12-19T04:22:23+00:00",
+  "today": "2026-12-19",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -90,36 +90,6 @@ window.CONF_DATA = {
     }
   ],
   "conferences": [
-    {
-      "id": "205ee2fa6d70",
-      "title": "XXV Зимняя школа по механике сплошных сред",
-      "organizer": "Российский национальный комитет по теоретической и прикладной механике, Секция механики Отделения энергетики, машиностроения, механики и процессов управления РАН, Уральское отделение РАН, «Институт механики сплошных сред Уральского отделения Российской академии наук» – филиал Пермского федерального исследовательского центра Уральского отделения Российской академии наук",
-      "disciplines": [
-        "Математика",
-        "Физика"
-      ],
-      "event_start": "2027-02-16",
-      "event_end": "2027-02-19",
-      "submission_deadline": "2026-12-18",
-      "location": "Пермь",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-17",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ras_events",
-          "source_name": "РАН",
-          "url": "https://new.ras.ru/press-center/events-additional/xxv-zimnyaya-shkola-po-mekhanike-sploshnykh-sred/",
-          "published_date": null
-        }
-      ]
-    },
     {
       "id": "64a8f9a8645c",
       "title": "XXVI Международная научная конференция «Модернизация России в условиях формирования нового мирового порядка»",
@@ -664,35 +634,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "f46fd713c9b9",
-      "title": "II Международная научная конференция «Судьба археологии в 1930-е годы: учреждения и сотрудники»",
-      "organizer": "Институт истории материальной культуры РАН, Санкт-Петербургское отделение РАН, Государственный Эрмитаж, Санкт-Петербургский филиал Архива РАН, Музей антропологии и этнографии им. Петра Великого (Кунсткамера) РАН",
-      "disciplines": [
-        "История и археология"
-      ],
-      "event_start": "2026-12-16",
-      "event_end": "2026-12-18",
-      "submission_deadline": "2026-05-01",
-      "location": "Санкт-Петербург",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-07-13",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "ras_events",
-          "source_name": "РАН",
-          "url": "https://new.ras.ru/press-center/events-additional/ii-mezhdunarodnaya-nauchnaya-konferentsiya-sudba-arkheologii-v-1930-e-gody-uchrezhdeniya-i-sotrudnik/",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "d7e9c3efe6ef",
       "title": "Четвертый международный Петербургский исторический форум",
       "organizer": "Санкт-Петербургский государственный университет",
@@ -717,39 +658,6 @@ window.CONF_DATA = {
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/pif_2027",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "59cf5d39bfbe",
-      "title": "X Международный форум «Аrs Sacra Audit»",
-      "organizer": "Московский государственный университет имени М.В.Ломоносова, Высшая школа государственного аудита, Студенческое научное общество ВШГА",
-      "disciplines": [
-        "Компьютерные науки",
-        "Экономика и менеджмент",
-        "Право"
-      ],
-      "event_start": "2026-12-16",
-      "event_end": "2026-12-18",
-      "submission_deadline": "2026-10-12",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-08-27",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "msu_events",
-          "source_name": "МГУ",
-          "url": "https://conf.msu.ru/rus/event/10574/",
           "published_date": null
         }
       ]
@@ -876,37 +784,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "2348f4f6c593",
-      "title": "Х Чтения памяти В.Т. Лисовского «Молодежь как субъект социальных отношений: от мировоззренческих установок к деятельности»",
-      "organizer": "Научный совет «Демографическое развитие и демографическая политика Российской Федерации» Федеральный научно-исследовательский социологический центр Российской академии наук Координационный центр развития кадрового потенциала в области демографии Санкт-Петербургский центр развития кадрового потенциала в области демографии",
-      "disciplines": [
-        "Социология (включая демографию и антропологию)"
-      ],
-      "event_start": "2026-12-17",
-      "event_end": "2026-12-18",
-      "submission_deadline": "2026-11-25",
-      "location": "Санкт-Петербург",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "organizer",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-14",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "socinst",
-          "source_name": "Социологический институт РАН",
-          "url": "https://socinst.ru/conferences/youngsoc2026/#files",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "069454ec525b",
       "title": "The 8th International Conference «Topical Issues of International Political Geography»",
       "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
@@ -1028,6 +905,36 @@ window.CONF_DATA = {
           "source": "msu_events",
           "source_name": "МГУ",
           "url": "https://conf.msu.ru/rus/event/10349/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "205ee2fa6d70",
+      "title": "XXV Зимняя школа по механике сплошных сред",
+      "organizer": "Российский национальный комитет по теоретической и прикладной механике, Секция механики Отделения энергетики, машиностроения, механики и процессов управления РАН, Уральское отделение РАН, «Институт механики сплошных сред Уральского отделения Российской академии наук» – филиал Пермского федерального исследовательского центра Уральского отделения Российской академии наук",
+      "disciplines": [
+        "Математика",
+        "Физика"
+      ],
+      "event_start": "2027-02-16",
+      "event_end": "2027-02-19",
+      "submission_deadline": "2026-12-18",
+      "location": "Пермь",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-11-17",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ras_events",
+          "source_name": "РАН",
+          "url": "https://new.ras.ru/press-center/events-additional/xxv-zimnyaya-shkola-po-mekhanike-sploshnykh-sred/",
           "published_date": null
         }
       ]
@@ -2264,6 +2171,35 @@ window.CONF_DATA = {
           "source": "hse_ann_sci",
           "source_name": "НИУ ВШЭ",
           "url": "https://hum.hse.ru/announcements/1136946780.html",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "f46fd713c9b9",
+      "title": "II Международная научная конференция «Судьба археологии в 1930-е годы: учреждения и сотрудники»",
+      "organizer": "Институт истории материальной культуры РАН, Санкт-Петербургское отделение РАН, Государственный Эрмитаж, Санкт-Петербургский филиал Архива РАН, Музей антропологии и этнографии им. Петра Великого (Кунсткамера) РАН",
+      "disciplines": [
+        "История и археология"
+      ],
+      "event_start": "2026-12-16",
+      "event_end": "2026-12-18",
+      "submission_deadline": "2026-05-01",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-07-13",
+      "status": "past",
+      "sources": [
+        {
+          "source": "ras_events",
+          "source_name": "РАН",
+          "url": "https://new.ras.ru/press-center/events-additional/ii-mezhdunarodnaya-nauchnaya-konferentsiya-sudba-arkheologii-v-1930-e-gody-uchrezhdeniya-i-sotrudnik/",
           "published_date": null
         }
       ]
@@ -6029,6 +5965,39 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "59cf5d39bfbe",
+      "title": "X Международный форум «Аrs Sacra Audit»",
+      "organizer": "Московский государственный университет имени М.В.Ломоносова, Высшая школа государственного аудита, Студенческое научное общество ВШГА",
+      "disciplines": [
+        "Компьютерные науки",
+        "Экономика и менеджмент",
+        "Право"
+      ],
+      "event_start": "2026-12-16",
+      "event_end": "2026-12-18",
+      "submission_deadline": "2026-10-12",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-08-27",
+      "status": "past",
+      "sources": [
+        {
+          "source": "msu_events",
+          "source_name": "МГУ",
+          "url": "https://conf.msu.ru/rus/event/10574/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "5abc0fc780e3",
       "title": "VI Международная научно-практическая конференция «Лингвокультурные аспекты глобализационных процессов: Cтолкновение и взаимопроникновение культурных кодов»",
       "organizer": "ИНИОН РАН",
@@ -8246,6 +8215,37 @@ window.CONF_DATA = {
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/konferenciya-molodyh-uchenyh-lingvistov",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "2348f4f6c593",
+      "title": "Х Чтения памяти В.Т. Лисовского «Молодежь как субъект социальных отношений: от мировоззренческих установок к деятельности»",
+      "organizer": "Научный совет «Демографическое развитие и демографическая политика Российской Федерации» Федеральный научно-исследовательский социологический центр Российской академии наук Координационный центр развития кадрового потенциала в области демографии Санкт-Петербургский центр развития кадрового потенциала в области демографии",
+      "disciplines": [
+        "Социология (включая демографию и антропологию)"
+      ],
+      "event_start": "2026-12-17",
+      "event_end": "2026-12-18",
+      "submission_deadline": "2026-11-25",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-14",
+      "status": "past",
+      "sources": [
+        {
+          "source": "socinst",
+          "source_name": "Социологический институт РАН",
+          "url": "https://socinst.ru/conferences/youngsoc2026/#files",
           "published_date": null
         }
       ]
