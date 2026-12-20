@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-19T05:13:44+00:00",
-  "crawled_at": "2026-12-19T04:22:23+00:00",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-20T07:04:17+00:00",
+  "crawled_at": "2026-12-20T04:46:26+00:00",
+  "today": "2026-12-20",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -387,6 +387,36 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "249a6c4df406",
+      "title": "XXVIII Всероссийская теоретико-методологическая конференция с международным участием «Социальная справедливость в жизненном мире интеллигенции: для себя, для других, вместе с другими»",
+      "organizer": "Социологический факультет ИСЭН РГГУ и Научный совет Отделения общественных наук РАН «Новые явления в общественном сознании и социальной практике»",
+      "disciplines": [
+        "Социология (включая демографию и антропологию)"
+      ],
+      "event_start": "2027-04-08",
+      "event_end": "2027-04-08",
+      "submission_deadline": "2027-02-01",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-20",
+      "status": "open",
+      "sources": [
+        {
+          "source": "rsuh",
+          "source_name": "РГГУ",
+          "url": "https://www.rsuh.ru/anons/xxviii-vserossiyskaya-teoretiko-metodologicheskaya-konferentsiya-s-mezhdunarodnym-uchastiem-sotsialnaya-spravedlivost-v-zhiznennom-mire-intelligentsii-dlya-sebya-dlya-drugikh-vmeste-s-drugimi/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "50960fe2d03c",
       "title": "Всероссийская научная конференция «Границы политического в меняющихся обществах (100-летию выхода «Понятия политического» Карла Шмитта посвящается)",
       "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
@@ -472,6 +502,35 @@ window.CONF_DATA = {
           "source": "ras_events",
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/lxxx-komarovskie-chteniya/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "a7a6b99e0f8b",
+      "title": "X международные Зверевские чтения по американистике",
+      "organizer": "Институт филологии и истории, историко-филологический факультет, кафедра сравнительной истории литератур и Институт международных отношений и политических наук, факультет международных отношений, кафедра американских исследований",
+      "disciplines": [
+        "Филология и лингвистика"
+      ],
+      "event_start": "2027-04-28",
+      "event_end": "2027-04-29",
+      "submission_deadline": "2027-03-15",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-20",
+      "status": "open",
+      "sources": [
+        {
+          "source": "rsuh",
+          "source_name": "РГГУ",
+          "url": "https://www.rsuh.ru/anons/konferentsiya-x-mezhdunarodnye-zverevskie-chteniya-po-amerikanistike/",
           "published_date": null
         }
       ]
@@ -689,38 +748,6 @@ window.CONF_DATA = {
           "source": "ras_events",
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/ii-mezhdistsiplinarnaya-nauchnaya-konferentsiya-chemnet-/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "dbd2e2a4f23c",
-      "title": "Алешинские чтения - 2026. Реальность и иллюзии в философии и литературе",
-      "organizer": "Философский факультет",
-      "disciplines": [
-        "Психология",
-        "История и археология",
-        "Филология и лингвистика",
-        "Философия, этика, религиоведение"
-      ],
-      "event_start": "2026-12-17",
-      "event_end": "2026-12-19",
-      "submission_deadline": "2026-11-10",
-      "location": "Аудитория 273 и другие",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines"
-      ],
-      "first_seen": "2026-09-19",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "rsuh",
-          "source_name": "РГГУ",
-          "url": "https://www.rsuh.ru/anons/konferentsiya-aleshinskie-chteniya-2026-realnost-i-illyuzii-v-filosofii-i-literature/",
           "published_date": null
         }
       ]
@@ -7617,6 +7644,38 @@ window.CONF_DATA = {
           "source": "inion",
           "source_name": "ИНИОН РАН",
           "url": "https://inion.ru/ru/about/news/iii-studencheskaia-nauchnaia-konferentciia-terra-scientiarum-gumanitarnye-i-mezhdistciplinarnye-issledovaniia-2026-anons/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "dbd2e2a4f23c",
+      "title": "Алешинские чтения - 2026. Реальность и иллюзии в философии и литературе",
+      "organizer": "Философский факультет",
+      "disciplines": [
+        "Психология",
+        "История и археология",
+        "Филология и лингвистика",
+        "Философия, этика, религиоведение"
+      ],
+      "event_start": "2026-12-17",
+      "event_end": "2026-12-19",
+      "submission_deadline": "2026-11-10",
+      "location": "Аудитория 273 и другие",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-09-19",
+      "status": "past",
+      "sources": [
+        {
+          "source": "rsuh",
+          "source_name": "РГГУ",
+          "url": "https://www.rsuh.ru/anons/konferentsiya-aleshinskie-chteniya-2026-realnost-i-illyuzii-v-filosofii-i-literature/",
           "published_date": null
         }
       ]
