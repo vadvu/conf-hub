@@ -1,7 +1,7 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-12-23T05:55:50+00:00",
-  "crawled_at": "2026-12-23T04:02:40+00:00",
+  "generated_at": "2026-12-23T16:56:52+00:00",
+  "crawled_at": "2026-12-23T16:27:52+00:00",
   "today": "2026-12-23",
   "sources_info": [
     {
@@ -265,6 +265,33 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "35998e180b5e",
+      "title": "Торжество инфраструктуры: социальные учреждения в жизни местных сообществ и пространстве поселений",
+      "organizer": "Фонд поддержки социальных исследований «Хамовники»",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Социология (включая демографию и антропологию)"
+      ],
+      "event_start": "2027-02-26",
+      "event_end": "2027-02-26",
+      "submission_deadline": "2027-01-11",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": "https://khamovniky.ru/torzhestvo-infrastruktury-socialnye-uchrezhdeniya-v-zhizni-mestnyx-soobshhestv-i-prostranstve-poselenij/",
+      "confidence": null,
+      "field_flags": [],
+      "first_seen": "2026-12-23",
+      "status": "open",
+      "sources": [
+        {
+          "source": "khamovniky.ru",
+          "source_name": "khamovniky.ru",
+          "url": "https://khamovniky.ru/torzhestvo-infrastruktury-socialnye-uchrezhdeniya-v-zhizni-mestnyx-soobshhestv-i-prostranstve-poselenij/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "9b949f114782",
       "title": "X Международная научная конференция «Проблемы сохранения церковного искусства»",
       "organizer": "Кафедра истории русского искусства",
@@ -324,6 +351,37 @@ window.CONF_DATA = {
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/xxi-konferentsiya-molodykh-uchyenykh-aspirantov-i-studentov-ifkhe-ran-fizikokhimiya-2027/",
           "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "3b261aef3a4d",
+      "title": "II научная конференция «Пространства чтения»",
+      "organizer": "Факультет истории; Университет; Школа искусств и культурного наследия",
+      "disciplines": [
+        "История и археология",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2027-03-19",
+      "event_end": "2027-03-20",
+      "submission_deadline": "2027-01-25",
+      "location": "Европейский университет",
+      "format": "гибрид",
+      "official_url": "https://forms.yandex.ru/u/6b28fd7b974ab2029bde9902",
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-23",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eusp",
+          "source_name": "ЕУСПб",
+          "url": "https://eusp.org/news/start-priema-zayavok-ii-nauchnaya-konferenciya-prostranstva-chteniya",
+          "published_date": "2026-12-23"
         }
       ]
     },
@@ -665,6 +723,36 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "520654063c82",
+      "title": "Международная научно-практическая конференция «Академическое книгоиздание: три века истории, смыслов и технологий»",
+      "organizer": "Российская академия наук и Издательство «Наука»",
+      "disciplines": [
+        "История и археология",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2027-05-26",
+      "event_end": "2027-05-27",
+      "submission_deadline": "2027-04-26",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-23",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ras_events",
+          "source_name": "РАН",
+          "url": "https://new.ras.ru/press-center/events-additional/mezhdunarodnaya-nauchno-prakticheskaya-konferentsiya-akademicheskoe-knigoizdanie-tri-veka-istorii-sm/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "b1d03144e037",
       "title": "II Петербургский международный социологический форум «Многомерная идентичность России и мира»",
       "organizer": "Отделение общественных наук Российской академии наук, Федеральное агентство по делам национальностей, Федеральный научно-исследовательский социологический центр Российской академии наук, Санкт-Петербургский государственный университет, Социологический институт РАН – филиал ФНИСЦ РАН",
@@ -690,38 +778,6 @@ window.CONF_DATA = {
           "source": "socinst",
           "source_name": "Социологический институт РАН",
           "url": "https://socinst.ru/conferences/socforum2027/#files",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "c9be6bfbc5b4",
-      "title": "Всероссийская научная конференция по исследованиям психологического консультирования и психотерапии",
-      "organizer": "не указан",
-      "disciplines": [
-        "Психология"
-      ],
-      "event_start": null,
-      "event_end": null,
-      "submission_deadline": "2027-10-07",
-      "location": null,
-      "format": null,
-      "official_url": null,
-      "confidence": 0.667,
-      "field_flags": [
-        "organizer",
-        "event_start",
-        "event_end",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-10-06",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ion_ranepa",
-          "source_name": "ИОН РАНХиГС",
-          "url": "https://ion.ranepa.ru/announcement/vserossiyskaya-nauchnaya-konferentsiya-po-issledovaniyam-psikhologicheskogo-konsultirovaniya-i-psikh/",
           "published_date": null
         }
       ]
@@ -5814,7 +5870,7 @@ window.CONF_DATA = {
         "disciplines",
         "official_url"
       ],
-      "first_seen": "2026-09-08",
+      "first_seen": "2026-08-05",
       "status": "past",
       "sources": [
         {
@@ -5834,33 +5890,7 @@ window.CONF_DATA = {
           "source_name": "НИУ ВШЭ (конференции)",
           "url": "https://lcsr.hse.ru/conference-medicine2026",
           "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "202f5d477e82",
-      "title": "Междисциплинарная научная конференция «Коморбидное поле 3.0: социальное благополучие, здоровье и медицина во множественных контекстах»",
-      "organizer": "Центр сравнительных исследований социального благополучия Факультета социальных наук НИУ ВШЭ",
-      "disciplines": [
-        "Здравоохранение",
-        "Психология",
-        "Социология (включая демографию и антропологию)",
-        "Медиа и коммуникации"
-      ],
-      "event_start": "2026-12-03",
-      "event_end": "2026-12-05",
-      "submission_deadline": "2026-10-04",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "disciplines"
-      ],
-      "first_seen": "2026-08-05",
-      "status": "past",
-      "sources": [
+        },
         {
           "source": "lcsr",
           "source_name": "ЦенСИБ НИУ ВШЭ",
@@ -5954,6 +5984,38 @@ window.CONF_DATA = {
           "source": "inion",
           "source_name": "ИНИОН РАН",
           "url": "https://inion.ru/ru/about/news/nauchno-prakticheskii-kruglyi-stol-na-temu-netraditcionnye-ugrozy-bezopasnosti-v-stranakh-zapada-informatcionnoe-pis-mo/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "c9be6bfbc5b4",
+      "title": "Всероссийская научная конференция по исследованиям психологического консультирования и психотерапии",
+      "organizer": "не указан",
+      "disciplines": [
+        "Психология"
+      ],
+      "event_start": "2026-11-10",
+      "event_end": "2026-11-10",
+      "submission_deadline": "2026-10-07",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "confidence": 0.667,
+      "field_flags": [
+        "organizer",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-10-06",
+      "status": "past",
+      "sources": [
+        {
+          "source": "ion_ranepa",
+          "source_name": "ИОН РАНХиГС",
+          "url": "https://ion.ranepa.ru/announcement/vserossiyskaya-nauchnaya-konferentsiya-po-issledovaniyam-psikhologicheskogo-konsultirovaniya-i-psikh/",
           "published_date": null
         }
       ]
