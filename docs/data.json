@@ -1,8 +1,8 @@
 {
   "version": "0.23.0",
-  "generated_at": "2026-12-22T06:26:26+00:00",
-  "crawled_at": "2026-12-22T04:09:31+00:00",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T05:55:50+00:00",
+  "crawled_at": "2026-12-23T04:02:40+00:00",
+  "today": "2026-12-23",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -261,6 +261,39 @@
           "source_name": "ЕУСПб",
           "url": "https://eusp.org/news/start-priema-zayavok-konferenciya-obschee-mesto-teoriya-i-praktika-pablik-arta",
           "published_date": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "id": "9b949f114782",
+      "title": "X Международная научная конференция «Проблемы сохранения церковного искусства»",
+      "organizer": "Кафедра истории русского искусства",
+      "disciplines": [
+        "История и археология",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2027-01-27",
+      "event_end": "2027-01-28",
+      "submission_deadline": "2027-01-15",
+      "location": "228 аудитория (профессорская)",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "organizer",
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-23",
+      "status": "open",
+      "sources": [
+        {
+          "source": "rsuh",
+          "source_name": "РГГУ",
+          "url": "https://www.rsuh.ru/anons/x-mezhdunarodnaya-nauchnaya-konferentsiya-problemy-sokhraneniya-tserkovnogo-iskusstva/",
+          "published_date": null
         }
       ]
     },
@@ -929,6 +962,33 @@
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/molodezhnaya-arkticheskaya-nauchnaya-sessiya",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "89d5c4e23763",
+      "title": "Круглый стол «20 лет кафедре автоматизированных систем документационного обеспечения управления»",
+      "organizer": "Кафедра автоматизированных систем документационного обеспечения управления",
+      "disciplines": [],
+      "event_start": "2026-12-24",
+      "event_end": "2026-12-24",
+      "submission_deadline": "2026-12-15",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-23",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "rsuh",
+          "source_name": "РГГУ",
+          "url": "https://www.rsuh.ru/anons/kruglyy-stol-20-let-kafedre-avtomatizirovannykh-sistem-dokumentatsionnogo-obespecheniya-upravleniya/",
           "published_date": null
         }
       ]
