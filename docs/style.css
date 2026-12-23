@@ -130,15 +130,15 @@ body[data-page="archive"] #g-deadline { display: none; }
   overflow-y: auto;
   overscroll-behavior: contain;
 }
-.filters summary {
-  cursor: pointer; font-weight: 600; padding: 10px 0;
-  list-style: none;
-}
-.filters summary::-webkit-details-marker { display: none; }
+.filters summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
+.filters:not([open]) { padding-bottom: 4px; }
 .fgroup { margin: 0 0 14px; padding-top: 10px; border-top: 1px solid var(--border); }
 .fgroup h3 { margin: 0 0 6px; font-size: .82rem; text-transform: uppercase;
              letter-spacing: .04em; color: var(--muted); }
 .fgroup label { display: block; padding: 3px 0; cursor: pointer; }
+@media (pointer: coarse) {
+  .fgroup label { min-block-size: 44px; display: flex; align-items: center; gap: 4px; }
+}
 .fcount { color: var(--muted); font-size: .85em; }
 .fgroup input { margin-right: 6px; accent-color: var(--accent); }
 #reset {

@@ -98,7 +98,9 @@
       Такая процедура спасает от вопиющих ошибок, но <b>всегда проверяйте детали на сайте организатора</b> по ссылке "Новость-первоисточник". 
     <p>
     
-    <p>База пополняется автоматически — примерно раз в день.</p>
+    <p>База пополняется автоматически — примерно раз в день.
+      Статус приёма заявок и число оставшихся дней рассчитываются по московскому времени.
+      Точное время закрытия приёма уточняйте у организаторов.</p>
 
     <p>Используемые источники (будут пополняться): <span id="src-list"><a href="https://eusp.org/news" target="_blank" rel="noopener">ЕУСПб</a>, <a href="https://www.hse.ru/news/announcements/scientific_actions/" target="_blank" rel="noopener">НИУ ВШЭ</a>, <a href="https://spb.hse.ru/announcements/" target="_blank" rel="noopener">НИУ ВШЭ (СПб)</a>, <a href="https://perm.hse.ru/news/announcements/scientific_actions/" target="_blank" rel="noopener">НИУ ВШЭ (Пермь)</a>, <a href="https://news.itmo.ru/ru/events/" target="_blank" rel="noopener">ИТМО</a>, <a href="https://mgimo.ru/about/news/announce/" target="_blank" rel="noopener">МГИМО</a>, <a href="https://msu.ru/science/allevents.html" target="_blank" rel="noopener">МГУ</a>, <a href="https://socinst.ru/events" target="_blank" rel="noopener">Социологический институт РАН</a>, <a href="https://inion.ru/ru/about/news/?category=4" target="_blank" rel="noopener">ИНИОН РАН</a>, <a href="https://ion.ranepa.ru/announcement/" target="_blank" rel="noopener">ИОН РАНХиГС</a>, <a href="https://www.rsuh.ru/anons/" target="_blank" rel="noopener">РГГУ</a>, <a href="https://news.tsu.ru/calendar-of-events/" target="_blank" rel="noopener">ТГУ</a>, <a href="https://lcsr.hse.ru/news/" target="_blank" rel="noopener">ЦенСИБ НИУ ВШЭ</a>, <a href="https://new.ras.ru/press-center/events-additional/" target="_blank" rel="noopener">РАН</a>, <a href="https://events.spbu.ru/" target="_blank" rel="noopener">СПбГУ</a>, <a href="https://mipt.ru/institute/events" target="_blank" rel="noopener">МФТИ</a>, <a href="https://urfu.ru/get-news/ru/news/?cols=3&amp;pid=53%2C11367%2C30302&amp;categories=1%2C10%2C12%2C130%2C155%2C2%2C212%2C232%2C27%2C277%2C3%2C329%2C33%2C380%2C381%2C4%2C5%2C52%2C6%2C8%2C9%2C90%2C93%2C96&amp;fullmode=1&amp;offset=0&amp;rows=100&amp;selected=0&amp;page=54&amp;show_categories=1" target="_blank" rel="noopener">УрФУ</a>, <a href="https://www.iccaras.ru/meropriyatiya.html" target="_blank" rel="noopener">ИКСА РАН</a>, <a href="https://iea-ras.ru/?cat=56" target="_blank" rel="noopener">ИЭА РАН</a>, <a href="https://www.hse.ru/science/HSEconf" target="_blank" rel="noopener">НИУ ВШЭ (конференции)</a>, <a href="https://iling.spb.ru/conferences" target="_blank" rel="noopener">ИЛИ РАН</a></span><p>
   <p id="about-generated" class="muted">В базе 280 конференций. Данные обновлены 23.12.2026 в 19:27 по МСК.</p>
@@ -118,7 +120,7 @@
 
 <div class="layout">
 <aside class="sidebar">
-  <details class="filters" open>
+  <details class="filters">
     <summary>Фильтры</summary>
 
     <section class="fgroup" id="g-open">
@@ -144,6 +146,10 @@
 
     <button id="reset" type="button">Сбросить фильтры</button>
   </details>
+  <script>
+    // Устанавливаем только начальное состояние. Выбор пользователя сохраняется при фильтрации.
+    document.querySelector(".sidebar .filters").open = !matchMedia("(max-width: 760px)").matches;
+  </script>
 </aside>
 
 <main>
@@ -199,7 +205,7 @@
 </style>
 
 <footer>
-  <p id="generated">Падальщик v0.23.0 · данные обновлены 23.12.2026 в 19:27 по МСК</p>
+  <p id="generated">Падальщик v0.24.1 · данные обновлены 23.12.2026 в 19:27 по МСК</p>
 
   <div class="people">
     <p><b>Важные люди</b>:</p>
@@ -233,7 +239,8 @@ const DATA = window.CONF_DATA || {conferences: []};
 const PAGE = document.body.dataset.page || "main";  // main | archive
 const MONTHS = ["января","февраля","марта","апреля","мая","июня",
                 "июля","августа","сентября","октября","ноября","декабря"];
-const NO_FORMAT = "не указан";
+const NO_FORMAT = "Не указан";
+function formatOf(c) { return c.format?.trim() || NO_FORMAT; }
 
 // какие расхождения моделей показывать пользователю флагом ⚑
 const VISIBLE_FLAGS = new Set(["event_start", "event_end", "submission_deadline"]);
@@ -251,28 +258,39 @@ const FIELD_NAMES = {
   submission_deadline: "дедлайн подачи заявки",
 };
 
-function parseISO(s) { return s ? new Date(s + "T00:00:00") : null; }
-
 function fmtDate(s) {
-  const d = parseISO(s);
-  return d ? `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}` : null;
+  if (!s) return null;
+  const [year, month, day] = s.split("-").map(Number);
+  return `${day} ${MONTHS[month-1]} ${year}`;
 }
 
 function fmtRange(a, b) {
   if (!a && !b) return "даты не указаны";
-  if (!b || a === b) return fmtDate(a || b);
-  const da = parseISO(a), db = parseISO(b);
-  if (da && db && da.getMonth() === db.getMonth() && da.getFullYear() === db.getFullYear())
-    return `${da.getDate()}–${db.getDate()} ${MONTHS[db.getMonth()]} ${db.getFullYear()}`;
+  if (!a || !b || a === b) return fmtDate(a || b);
+  if (a.slice(0, 7) === b.slice(0, 7))
+    return `${Number(a.slice(-2))}–${fmtDate(b)}`;
   return `${fmtDate(a)} — ${fmtDate(b)}`;
 }
 
-const todayISO = new Date().toISOString().slice(0, 10);
+const MSK = "Europe/Moscow";
+// В автономном HTML, в том числе в Safari, не требуется загрузка библиотек.
+const mskCalendar = new Intl.DateTimeFormat("sv-SE", {
+  timeZone: MSK, calendar: "iso8601", year: "numeric", month: "2-digit", day: "2-digit"
+});
+function moscowDay() {
+  const now = Date.now();
+  if (globalThis.Temporal?.Instant)
+    return Temporal.Instant.fromEpochMilliseconds(now).toZonedDateTimeISO(MSK).toPlainDate().toString();
+  return mskCalendar.format(now);
+}
+let todayISO = moscowDay();
 
 function daysLeft(s) {
-  const d = parseISO(s);
-  if (!d) return null;
-  return Math.ceil((d - new Date().setHours(0, 0, 0, 0)) / 86400000);
+  if (!s) return null;
+  if (globalThis.Temporal?.PlainDate) return Temporal.PlainDate.from(todayISO).until(s).days;
+  // Оба аргумента — календарные YYYY-MM-DD. Date.parse даёт одинаковую
+  // шкалу для разности дней даже в часовых поясах с переводом часов.
+  return (Date.parse(s) - Date.parse(todayISO)) / 86400000;
 }
 
 // статус на момент ПРОСМОТРА (зеркалит compute_status в build_site.py)
@@ -341,7 +359,7 @@ function render(items) {
     row(box, "Даты проведения", fmtRange(c.event_start, c.event_end));
     row(box, "Дедлайн подачи заявки", fmtDate(c.submission_deadline) || "не указан");
     row(box, "Город", c.location);
-    row(box, "Формат", c.format || NO_FORMAT);
+    row(box, "Формат", formatOf(c));
     row(box, "Организатор", c.organizer);
     card.appendChild(box);
 
@@ -373,8 +391,11 @@ function render(items) {
 // --- построение чекбоксов фильтров из данных ---
 // главная — только не прошедшие (open+closed); архив — только прошедшие.
 // Статус считается на момент просмотра, а не сборки.
-const ALL = DATA.conferences.filter(c =>
-  PAGE === "archive" ? status(c) === "past" : status(c) !== "past");
+function pageCards() {
+  return DATA.conferences.filter(c =>
+    PAGE === "archive" ? status(c) === "past" : status(c) !== "past");
+}
+let ALL = pageCards();
 
 // --- слайдеры диапазона дат (noUiSlider); null-диапазон = фильтр неактивен ---
 let dlRange = null, evRange = null;
@@ -384,10 +405,12 @@ function initSliders() {
   const dayMs = 86400000;
   const toISO = ts => new Date(+ts).toISOString().slice(0, 10);
 
-  function make(elId, labelId, dates, setRange) {
+  function make(elId, labelId, dates, selected, setRange) {
     const el = document.getElementById(elId);
     if (!el) return;
-    const uniq = [...new Set(dates.filter(Boolean))].sort();
+    if (el.noUiSlider) el.noUiSlider.destroy();
+    const uniq = [...new Set(dates.concat(selected || []).filter(Boolean))].sort();
+    el.closest(".fgroup").style.display = "";
     if (uniq.length < 2) {                      // не из чего строить диапазон
       el.closest(".fgroup").style.display = "none";
       return;
@@ -403,13 +426,14 @@ function initSliders() {
       const full = +vals[0] <= min && +vals[1] >= max;
       setRange(full ? null : [a, b]);
     });
+    if (selected) el.noUiSlider.set(selected.map(Date.parse));
     el.noUiSlider.on("change", apply);   // пересчёт по отпусканию ручки
   }
 
   make("dl-slider", "dl-label",
-       ALL.map(c => c.submission_deadline), r => dlRange = r);
+       ALL.map(c => c.submission_deadline), dlRange, r => dlRange = r);
   make("ev-slider", "ev-label",
-       ALL.map(c => c.event_start), r => evRange = r);
+       ALL.map(c => c.event_start), evRange, r => evRange = r);
 }
 
 // span'ы счётчиков «(N)» у чекбоксов: {значение: элемент}
@@ -417,10 +441,14 @@ const countSpans = { fmt: {}, disc: {} };
 
 function addChecks(groupId, values, name) {
   const g = document.getElementById(groupId);
-  for (const v of values) {
+  const selected = checked(name);
+  g.querySelectorAll("label").forEach(label => label.remove());
+  countSpans[name] = {};
+  for (const v of new Set([...values, ...selected])) {
     const label = el("label");
     const cb = document.createElement("input");
     cb.type = "checkbox"; cb.name = name; cb.value = v;
+    cb.checked = selected.includes(v);
     label.appendChild(cb);
     label.appendChild(document.createTextNode(" " + v + " "));
     const cnt = el("span", "fcount", "");
@@ -430,14 +458,15 @@ function addChecks(groupId, values, name) {
   }
 }
 
-// «не указан» в фильтре не показываем: карточки без формата под фильтр
-// не попадают (он на них просто не действует)
-const formats = [...new Set(ALL.map(c => c.format).filter(Boolean))]
-  .sort((a, b) => a.localeCompare(b, "ru"));
-addChecks("g-fmt", formats, "fmt");
-const discs = [...new Set(ALL.flatMap(c => c.disciplines || []))].sort((a, b) => a.localeCompare(b, "ru"));
-addChecks("g-disc", discs, "disc");
-if (!discs.length) document.getElementById("g-disc").style.display = "none";
+function initFilters() {
+  const formats = [...new Set(ALL.map(formatOf))].filter(f => f !== NO_FORMAT)
+    .sort((a, b) => a.localeCompare(b, "ru"));
+  addChecks("g-fmt", [...formats, NO_FORMAT], "fmt");
+  const discs = [...new Set(ALL.flatMap(c => c.disciplines || []))].sort((a, b) => a.localeCompare(b, "ru"));
+  addChecks("g-disc", discs, "disc");
+  document.getElementById("g-disc").hidden = !discs.length && !checked("disc").length;
+  initSliders();
+}
 
 function checked(name) {
   return [...document.querySelectorAll(`input[name="${name}"]:checked`)].map(i => i.value);
@@ -506,8 +535,7 @@ function apply() {
   const qTokens = normText(needle).split(" ").filter(t => t.length >= 3);
   const passSearch = c => !qTokens.length ||
     qTokens.every(qt => tokenMatch(qt, normText(c.title + " " + (c.organizer || "")).split(" ")));
-  // формат: карточки без формата под фильтр не попадают
-  const passFmt = c => !fmtSel.length || !c.format || fmtSel.includes(c.format);
+  const passFmt = c => !fmtSel.length || fmtSel.includes(formatOf(c));
   const passDisc = c => !discSel.length ||
     (c.disciplines || []).some(d => discSel.includes(d));
   // слайдеры: полный диапазон = фильтр выключен (карточки без даты проходят);
@@ -529,7 +557,7 @@ function apply() {
   const baseNoFmt = ALL.filter(c =>
     passStatus(c) && passSearch(c) && passDisc(c) && passDl(c) && passEv(c));
   for (const [v, span] of Object.entries(countSpans.fmt))
-    span.textContent = `(${baseNoFmt.filter(c => c.format === v).length})`;
+    span.textContent = `(${baseNoFmt.filter(c => formatOf(c) === v).length})`;
   const baseNoDisc = ALL.filter(c =>
     passStatus(c) && passSearch(c) && passFmt(c) && passDl(c) && passEv(c));
   for (const [v, span] of Object.entries(countSpans.disc))
@@ -560,9 +588,9 @@ function fmtGeneratedMsk(iso) {
   if (!iso) return "—";
   const d = new Date(iso);
   const date = new Intl.DateTimeFormat("ru-RU",
-    {timeZone: "Europe/Moscow", day: "2-digit", month: "2-digit", year: "numeric"}).format(d);
+    {timeZone: MSK, day: "2-digit", month: "2-digit", year: "numeric"}).format(d);
   const time = new Intl.DateTimeFormat("ru-RU",
-    {timeZone: "Europe/Moscow", hour: "2-digit", minute: "2-digit"}).format(d);
+    {timeZone: MSK, hour: "2-digit", minute: "2-digit"}).format(d);
   return `${date} в ${time} по МСК`;
 }
 
@@ -587,7 +615,7 @@ if (srcList) {
 }
 const aboutGen = document.getElementById("about-generated");
 if (aboutGen) aboutGen.textContent =
-  `В базе ${ALL.length} конференций. Данные обновлены ${fmtGeneratedMsk(dataStamp)}.`;
+  `В базе ${DATA.conferences.length} конференций. Данные обновлены ${fmtGeneratedMsk(dataStamp)}.`;
 
 // аккордеон: открытие одного раздела «о проекте» сворачивает остальные
 document.querySelectorAll(".about-group .about").forEach(d => {
@@ -626,7 +654,23 @@ function focusHash() {
 }
 window.addEventListener("hashchange", focusHash);
 
-initSliders();
+// Синхронизация на границе минуты и после сна вкладки. Списки и фильтры
+// перестраиваются только при смене календарного дня в Москве.
+function checkDay() {
+  const day = moscowDay();
+  if (day === todayISO) return;
+  todayISO = day;
+  ALL = pageCards();
+  initFilters();
+  apply();
+}
+function scheduleDayCheck() {
+  setTimeout(() => { checkDay(); scheduleDayCheck(); }, 60000 - Date.now() % 60000);
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden) checkDay(); });
+window.addEventListener("pageshow", checkDay);
+scheduleDayCheck();
+initFilters();
 apply();
 focusHash();
 </script>
