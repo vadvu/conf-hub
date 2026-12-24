@@ -1,8 +1,8 @@
 {
   "version": "0.24.1",
-  "generated_at": "2026-12-23T19:16:29+00:00",
-  "crawled_at": "2026-12-23T16:27:52+00:00",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T03:02:45+00:00",
+  "crawled_at": "2026-12-24T03:01:29+00:00",
+  "today": "2026-12-24",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -90,37 +90,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "64a8f9a8645c",
-      "title": "XXVI Международная научная конференция «Модернизация России в условиях формирования нового мирового порядка»",
-      "organizer": "ИНИОН РАН",
-      "disciplines": [
-        "Экономика и менеджмент",
-        "Социология (включая демографию и антропологию)",
-        "Политология и международные отношения (включая ГМУ)"
-      ],
-      "event_start": "2027-01-26",
-      "event_end": "2027-01-27",
-      "submission_deadline": "2026-12-23",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-26",
-      "status": "open",
-      "sources": [
-        {
-          "source": "inion",
-          "source_name": "ИНИОН РАН",
-          "url": "https://inion.ru/ru/about/news/xxvi-mezhdunarodnaia-nauchnaia-konferentciia-modernizatciia-rossii-v-usloviiakh-formirovaniia-novogo-mirovogo-poriadka/",
-          "published_date": null
-        }
-      ]
-    },
     {
       "id": "4a56b7786491",
       "title": "Международная научно-практическая конференция «Современная научная литература: эффективные практики создания, распространения, библиотечной работы»",
@@ -901,35 +870,6 @@
       ]
     },
     {
-      "id": "becef2ea336f",
-      "title": "Всероссийская научная конференция «Н.М. Карамзин и русская литература»",
-      "organizer": "Филологический факультет МГУ имени М.В. Ломоносова и кафедра истории русской литературы",
-      "disciplines": [
-        "Филология и лингвистика"
-      ],
-      "event_start": "2026-12-23",
-      "event_end": "2026-12-23",
-      "submission_deadline": "2026-11-15",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": "https://forms.yandex.ru/u/6ac922009029028116c43a4c",
-      "confidence": 0.95,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-10-20",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "msu_events",
-          "source_name": "МГУ",
-          "url": "https://conf.msu.ru/rus/event/10748/",
-          "published_date": null
-        }
-      ]
-    },
-    {
       "id": "069454ec525b",
       "title": "The 8th International Conference «Topical Issues of International Political Geography»",
       "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
@@ -1023,6 +963,34 @@
       ]
     },
     {
+      "id": "6d6bb894f2e7",
+      "title": "Вненаучная конференция",
+      "organizer": "Научное управление МФТИ и Центр научной коммуникации Физтеха",
+      "disciplines": [],
+      "event_start": "2026-12-24",
+      "event_end": "2026-12-24",
+      "submission_deadline": "2026-12-10",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.9,
+      "field_flags": [
+        "title",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-24",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "mipt_events",
+          "source_name": "МФТИ",
+          "url": "https://mipt.ru/institute/events/vnenauchnaya-konferentsiya-mfti",
+          "published_date": "2026-12-09"
+        }
+      ]
+    },
+    {
       "id": "89d5c4e23763",
       "title": "Круглый стол «20 лет кафедре автоматизированных систем документационного обеспечения управления»",
       "organizer": "Кафедра автоматизированных систем документационного обеспечения управления",
@@ -1108,6 +1076,37 @@
           "source": "ras_events",
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/xxv-zimnyaya-shkola-po-mekhanike-sploshnykh-sred/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "64a8f9a8645c",
+      "title": "XXVI Международная научная конференция «Модернизация России в условиях формирования нового мирового порядка»",
+      "organizer": "ИНИОН РАН",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Социология (включая демографию и антропологию)",
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2027-01-26",
+      "event_end": "2027-01-27",
+      "submission_deadline": "2026-12-23",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-11-26",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "inion",
+          "source_name": "ИНИОН РАН",
+          "url": "https://inion.ru/ru/about/news/xxvi-mezhdunarodnaia-nauchnaia-konferentciia-modernizatciia-rossii-v-usloviiakh-formirovaniia-novogo-mirovogo-poriadka/",
           "published_date": null
         }
       ]
@@ -8011,6 +8010,35 @@
           "source": "msu_events",
           "source_name": "МГУ",
           "url": "https://conf.msu.ru/rus/event/10747/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "becef2ea336f",
+      "title": "Всероссийская научная конференция «Н.М. Карамзин и русская литература»",
+      "organizer": "Филологический факультет МГУ имени М.В. Ломоносова и кафедра истории русской литературы",
+      "disciplines": [
+        "Филология и лингвистика"
+      ],
+      "event_start": "2026-12-23",
+      "event_end": "2026-12-23",
+      "submission_deadline": "2026-11-15",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": "https://forms.yandex.ru/u/6ac922009029028116c43a4c",
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-10-20",
+      "status": "past",
+      "sources": [
+        {
+          "source": "msu_events",
+          "source_name": "МГУ",
+          "url": "https://conf.msu.ru/rus/event/10748/",
           "published_date": null
         }
       ]
