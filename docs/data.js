@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.24.1",
-  "generated_at": "2026-12-24T03:02:45+00:00",
-  "crawled_at": "2026-12-24T03:01:29+00:00",
-  "today": "2026-12-24",
+  "generated_at": "2026-12-25T04:30:11+00:00",
+  "crawled_at": "2026-12-25T03:28:39+00:00",
+  "today": "2026-12-25",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -841,35 +841,6 @@ window.CONF_DATA = {
       ]
     },
     {
-      "id": "741dfae67455",
-      "title": "Горизонты нанофотоники",
-      "organizer": "МФТИ",
-      "disciplines": [
-        "Физика"
-      ],
-      "event_start": "2026-12-22",
-      "event_end": "2026-12-24",
-      "submission_deadline": "2026-11-15",
-      "location": "Долгопрудный",
-      "format": "очно",
-      "official_url": "https://nanophotonics-conf.mipt.ru/",
-      "confidence": 0.883,
-      "field_flags": [
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-10-19",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "mipt_events",
-          "source_name": "МФТИ",
-          "url": "https://mipt.ru/institute/events/konferentsiya-gorizonty-nanofotoniki-2026",
-          "published_date": "2026-07-27"
-        }
-      ]
-    },
-    {
       "id": "069454ec525b",
       "title": "The 8th International Conference «Topical Issues of International Political Geography»",
       "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
@@ -958,61 +929,6 @@ window.CONF_DATA = {
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/molodezhnaya-arkticheskaya-nauchnaya-sessiya",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "6d6bb894f2e7",
-      "title": "Вненаучная конференция",
-      "organizer": "Научное управление МФТИ и Центр научной коммуникации Физтеха",
-      "disciplines": [],
-      "event_start": "2026-12-24",
-      "event_end": "2026-12-24",
-      "submission_deadline": "2026-12-10",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.9,
-      "field_flags": [
-        "title",
-        "location",
-        "format"
-      ],
-      "first_seen": "2026-12-24",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "mipt_events",
-          "source_name": "МФТИ",
-          "url": "https://mipt.ru/institute/events/vnenauchnaya-konferentsiya-mfti",
-          "published_date": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "id": "89d5c4e23763",
-      "title": "Круглый стол «20 лет кафедре автоматизированных систем документационного обеспечения управления»",
-      "organizer": "Кафедра автоматизированных систем документационного обеспечения управления",
-      "disciplines": [],
-      "event_start": "2026-12-24",
-      "event_end": "2026-12-24",
-      "submission_deadline": "2026-12-15",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-23",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "rsuh",
-          "source_name": "РГГУ",
-          "url": "https://www.rsuh.ru/anons/kruglyy-stol-20-let-kafedre-avtomatizirovannykh-sistem-dokumentatsionnogo-obespecheniya-upravleniya/",
           "published_date": null
         }
       ]
@@ -8015,6 +7931,35 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "741dfae67455",
+      "title": "Горизонты нанофотоники",
+      "organizer": "МФТИ",
+      "disciplines": [
+        "Физика"
+      ],
+      "event_start": "2026-12-22",
+      "event_end": "2026-12-24",
+      "submission_deadline": "2026-11-15",
+      "location": "Долгопрудный",
+      "format": "очно",
+      "official_url": "https://nanophotonics-conf.mipt.ru/",
+      "confidence": 0.883,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-10-19",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mipt_events",
+          "source_name": "МФТИ",
+          "url": "https://mipt.ru/institute/events/konferentsiya-gorizonty-nanofotoniki-2026",
+          "published_date": "2026-07-27"
+        }
+      ]
+    },
+    {
       "id": "becef2ea336f",
       "title": "Всероссийская научная конференция «Н.М. Карамзин и русская литература»",
       "organizer": "Филологический факультет МГУ имени М.В. Ломоносова и кафедра истории русской литературы",
@@ -8607,6 +8552,61 @@ window.CONF_DATA = {
           "source": "mgimo_ann",
           "source_name": "МГИМО",
           "url": "https://mgimo.ru/about/news/announce/am-2026/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "6d6bb894f2e7",
+      "title": "Вненаучная конференция",
+      "organizer": "Научное управление МФТИ и Центр научной коммуникации Физтеха",
+      "disciplines": [],
+      "event_start": "2026-12-24",
+      "event_end": "2026-12-24",
+      "submission_deadline": "2026-12-10",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.9,
+      "field_flags": [
+        "title",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-24",
+      "status": "past",
+      "sources": [
+        {
+          "source": "mipt_events",
+          "source_name": "МФТИ",
+          "url": "https://mipt.ru/institute/events/vnenauchnaya-konferentsiya-mfti",
+          "published_date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "89d5c4e23763",
+      "title": "Круглый стол «20 лет кафедре автоматизированных систем документационного обеспечения управления»",
+      "organizer": "Кафедра автоматизированных систем документационного обеспечения управления",
+      "disciplines": [],
+      "event_start": "2026-12-24",
+      "event_end": "2026-12-24",
+      "submission_deadline": "2026-12-15",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-23",
+      "status": "past",
+      "sources": [
+        {
+          "source": "rsuh",
+          "source_name": "РГГУ",
+          "url": "https://www.rsuh.ru/anons/kruglyy-stol-20-let-kafedre-avtomatizirovannykh-sistem-dokumentatsionnogo-obespecheniya-upravleniya/",
           "published_date": null
         }
       ]
