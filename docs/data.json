@@ -1,8 +1,8 @@
 {
   "version": "0.24.1",
-  "generated_at": "2026-12-25T04:30:11+00:00",
-  "crawled_at": "2026-12-25T03:28:39+00:00",
-  "today": "2026-12-25",
+  "generated_at": "2026-12-26T04:51:33+00:00",
+  "crawled_at": "2026-12-26T03:16:56+00:00",
+  "today": "2026-12-26",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -90,62 +90,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "4a56b7786491",
-      "title": "Международная научно-практическая конференция «Современная научная литература: эффективные практики создания, распространения, библиотечной работы»",
-      "organizer": "ИНИОН РАН, РГБ, РБА, ИИЕТ РАН, ЦНБ НАН Беларуси",
-      "disciplines": [
-        "Филология и лингвистика"
-      ],
-      "event_start": "2027-03-30",
-      "event_end": "2027-03-31",
-      "submission_deadline": "2026-12-25",
-      "location": "Москва",
-      "format": "гибрид",
-      "official_url": null,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-11-22",
-      "status": "open",
-      "sources": [
-        {
-          "source": "inion",
-          "source_name": "ИНИОН РАН",
-          "url": "https://inion.ru/ru/about/news/konferentciia-sovremennaia-nauchnaia-literatura-effektivnye-praktiki-sozdaniia-rasprostraneniia-bibliotechnoi-raboty-anons/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "d869423c4636",
-      "title": "Конференция «Прикладная эконометрика»",
-      "organizer": "Департамент прикладной экономики Факультета экономических наук НИУ ВШЭ",
-      "disciplines": [
-        "Экономика и менеджмент"
-      ],
-      "event_start": "2027-04-23",
-      "event_end": "2027-04-24",
-      "submission_deadline": "2026-12-25",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": "https://ae.hse.ru/",
-      "confidence": 0.933,
-      "field_flags": [],
-      "first_seen": "2026-11-27",
-      "status": "open",
-      "sources": [
-        {
-          "source": "hse_conf",
-          "source_name": "НИУ ВШЭ (конференции)",
-          "url": "https://economics.hse.ru/depe/announcements/1221372740.html",
-          "published_date": null
-        }
-      ]
-    },
     {
       "id": "fb319db4b2f1",
       "title": "XXVII Апрельская международная научная конференция имени Е.Г. Ясина",
@@ -597,6 +541,32 @@
       ]
     },
     {
+      "id": "430638bedf1b",
+      "title": "XI Международный экономический симпозиум",
+      "organizer": "Санкт-Петербургский государственный университет",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2027-04-15",
+      "event_end": "2027-04-17",
+      "submission_deadline": "2027-03-01",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.967,
+      "field_flags": [],
+      "first_seen": "2026-12-26",
+      "status": "open",
+      "sources": [
+        {
+          "source": "spbu_events",
+          "source_name": "СПбГУ",
+          "url": "https://events.spbu.ru/econsymp_2027",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "a7a6b99e0f8b",
       "title": "X международные Зверевские чтения по американистике",
       "organizer": "Институт филологии и истории, историко-филологический факультет, кафедра сравнительной истории литератур и Институт международных отношений и политических наук, факультет международных отношений, кафедра американских исследований",
@@ -1023,6 +993,62 @@
           "source": "inion",
           "source_name": "ИНИОН РАН",
           "url": "https://inion.ru/ru/about/news/xxvi-mezhdunarodnaia-nauchnaia-konferentciia-modernizatciia-rossii-v-usloviiakh-formirovaniia-novogo-mirovogo-poriadka/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "4a56b7786491",
+      "title": "Международная научно-практическая конференция «Современная научная литература: эффективные практики создания, распространения, библиотечной работы»",
+      "organizer": "ИНИОН РАН, РГБ, РБА, ИИЕТ РАН, ЦНБ НАН Беларуси",
+      "disciplines": [
+        "Филология и лингвистика"
+      ],
+      "event_start": "2027-03-30",
+      "event_end": "2027-03-31",
+      "submission_deadline": "2026-12-25",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-11-22",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "inion",
+          "source_name": "ИНИОН РАН",
+          "url": "https://inion.ru/ru/about/news/konferentciia-sovremennaia-nauchnaia-literatura-effektivnye-praktiki-sozdaniia-rasprostraneniia-bibliotechnoi-raboty-anons/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "d869423c4636",
+      "title": "Конференция «Прикладная эконометрика»",
+      "organizer": "Департамент прикладной экономики Факультета экономических наук НИУ ВШЭ",
+      "disciplines": [
+        "Экономика и менеджмент"
+      ],
+      "event_start": "2027-04-23",
+      "event_end": "2027-04-24",
+      "submission_deadline": "2026-12-25",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": "https://ae.hse.ru/",
+      "confidence": 0.933,
+      "field_flags": [],
+      "first_seen": "2026-11-27",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://economics.hse.ru/depe/announcements/1221372740.html",
           "published_date": null
         }
       ]
