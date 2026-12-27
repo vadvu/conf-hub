@@ -1,8 +1,8 @@
 {
   "version": "0.24.1",
-  "generated_at": "2026-12-26T04:51:33+00:00",
-  "crawled_at": "2026-12-26T03:16:56+00:00",
-  "today": "2026-12-26",
+  "generated_at": "2026-12-27T04:20:40+00:00",
+  "crawled_at": "2026-12-27T03:43:47+00:00",
+  "today": "2026-12-27",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -806,35 +806,6 @@
           "source": "ras_events",
           "source_name": "РАН",
           "url": "https://new.ras.ru/press-center/events-additional/ii-mezhdistsiplinarnaya-nauchnaya-konferentsiya-chemnet-/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "069454ec525b",
-      "title": "The 8th International Conference «Topical Issues of International Political Geography»",
-      "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
-      "disciplines": [
-        "Политология и международные отношения (включая ГМУ)"
-      ],
-      "event_start": "2026-12-25",
-      "event_end": "2026-12-26",
-      "submission_deadline": "2026-12-01",
-      "location": "Санкт-Петербург",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.967,
-      "field_flags": [
-        "title",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-22",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "socinst",
-          "source_name": "Социологический институт РАН",
-          "url": "https://socinst.ru/conferences/tipg2026/#files",
           "published_date": null
         }
       ]
@@ -8456,6 +8427,35 @@
           "source": "socinst",
           "source_name": "Социологический институт РАН",
           "url": "https://socinst.ru/conferences/youngsoc2026/#files",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "069454ec525b",
+      "title": "The 8th International Conference «Topical Issues of International Political Geography»",
+      "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
+      "disciplines": [
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2026-12-25",
+      "event_end": "2026-12-26",
+      "submission_deadline": "2026-12-01",
+      "location": "Санкт-Петербург",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-11-22",
+      "status": "past",
+      "sources": [
+        {
+          "source": "socinst",
+          "source_name": "Социологический институт РАН",
+          "url": "https://socinst.ru/conferences/tipg2026/#files",
           "published_date": null
         }
       ]
