@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.24.1",
-  "generated_at": "2026-12-28T04:41:24+00:00",
-  "crawled_at": "2026-12-28T03:50:55+00:00",
-  "today": "2026-12-28",
+  "generated_at": "2026-12-29T03:02:38+00:00",
+  "crawled_at": "2026-12-29T03:01:16+00:00",
+  "today": "2026-12-29",
   "sources_info": [
     {
       "name": "ЕУСПб",
