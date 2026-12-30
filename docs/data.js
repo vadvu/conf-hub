@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.24.1",
-  "generated_at": "2026-12-29T03:02:38+00:00",
-  "crawled_at": "2026-12-29T03:01:16+00:00",
-  "today": "2026-12-29",
+  "generated_at": "2026-12-30T03:04:34+00:00",
+  "crawled_at": "2026-12-30T03:01:37+00:00",
+  "today": "2026-12-30",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -238,6 +238,35 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "91189ae21d6b",
+      "title": "Становление и эволюция научных школ по демографии в фокусе современных вызовов",
+      "organizer": "Научный совет РАН «Демографическое развитие и демографическая политика Российской Федерации»",
+      "disciplines": [
+        "Социология (включая демографию и антропологию)"
+      ],
+      "event_start": "2027-02-08",
+      "event_end": "2027-02-08",
+      "submission_deadline": "2027-01-20",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.917,
+      "field_flags": [
+        "title",
+        "format"
+      ],
+      "first_seen": "2026-12-30",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ras_events",
+          "source_name": "РАН",
+          "url": "https://new.ras.ru/press-center/events-additional/stanovlenie-i-evolyutsiya-nauchnykh-shkol-po-demografii-v-fokuse-sovremennykh-vyzovov-rasshirennoe-z/",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "895cd0ad3665",
       "title": "XXI Конференция молодых учёных, аспирантов и студентов ИФХЭ РАН «Физикохимия – 2027»",
       "organizer": "Институт физической химии и электрохимии им. А.Н. Фрумкина РАН",
@@ -451,6 +480,37 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "7d5b15bdb08a",
+      "title": "Первая молодежная конференция по иудаике и израилеведению Newish",
+      "organizer": "Центр «Петербургская иудаика», Исследовательский центр Еврейского музея и центра толерантности, Европейский университет",
+      "disciplines": [
+        "Социология (включая демографию и антропологию)",
+        "История и археология",
+        "Филология и лингвистика"
+      ],
+      "event_start": "2027-04-06",
+      "event_end": "2027-04-08",
+      "submission_deadline": "2027-02-14",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-30",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eusp",
+          "source_name": "ЕУСПб",
+          "url": "https://eusp.org/news/startoval-priem-zayavok-na-uchastie-v-pervoy-molodezhnoy-konferencii-po-iudaike-i-izrailevedeniyu-newish",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
       "id": "50960fe2d03c",
       "title": "Всероссийская научная конференция «Границы политического в меняющихся обществах (100-летию выхода «Понятия политического» Карла Шмитта посвящается)",
       "organizer": "Социологический институт РАН – филиал ФНИСЦ РАН",
@@ -512,6 +572,35 @@ window.CONF_DATA = {
       ]
     },
     {
+      "id": "61455fb818fe",
+      "title": "Всероссийская научная конференция «(Не)новые вызовы и возможности социологии»",
+      "organizer": "Федеральный научно-исследовательский социологический центр РАН, Социологический институт РАН — филиал ФНИСЦ РАН, Санкт-Петербургский государственный экономический университет (СПбГЭУ), кафедра статистики и эконометрики, Журнал «Петербургская социология сегодня», Совет молодых ученых СИ РАН — филиал ФНИСЦ РАН, Европейский университет в Санкт-Петербурге",
+      "disciplines": [
+        "Социология (включая демографию и антропологию)"
+      ],
+      "event_start": "2027-04-23",
+      "event_end": "2027-04-24",
+      "submission_deadline": "2027-02-28",
+      "location": "Санкт-Петербург",
+      "format": "гибрид",
+      "official_url": "https://forms.socinst.ru/form/view?id=22",
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-30",
+      "status": "open",
+      "sources": [
+        {
+          "source": "socinst",
+          "source_name": "Социологический институт РАН",
+          "url": "https://socinst.ru/conferences/socpossibilities2027/#files",
+          "published_date": null
+        }
+      ]
+    },
+    {
       "id": "79499e49fcd3",
       "title": "Комаровские чтения",
       "organizer": "Федеральный научный центр биоразнообразия наземной биоты Восточной Азии Дальневосточного отделения Российской академии наук",
@@ -562,6 +651,35 @@ window.CONF_DATA = {
           "source": "spbu_events",
           "source_name": "СПбГУ",
           "url": "https://events.spbu.ru/econsymp_2027",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "2d467e477b40",
+      "title": "Китайский язык: актуальные вопросы языкознания, переводоведения и лингводидактики",
+      "organizer": "Кафедра китайского, вьетнамского, бирманского, тайского, лаосского и кхмерского языков МГИМО МИД России",
+      "disciplines": [
+        "Филология и лингвистика"
+      ],
+      "event_start": "2027-03-12",
+      "event_end": "2027-03-12",
+      "submission_deadline": "2027-03-05",
+      "location": "Москва",
+      "format": "гибрид",
+      "official_url": null,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-30",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mgimo_ann",
+          "source_name": "МГИМО",
+          "url": "https://mgimo.ru/about/news/announce/conf-chinese-language-research-12-03-27/",
           "published_date": null
         }
       ]
