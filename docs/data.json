@@ -1,8 +1,8 @@
 {
   "version": "0.24.1",
-  "generated_at": "2026-12-30T03:04:34+00:00",
-  "crawled_at": "2026-12-30T03:01:37+00:00",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T03:01:05+00:00",
+  "crawled_at": "2026-12-31T03:00:55+00:00",
+  "today": "2026-12-31",
   "sources_info": [
     {
       "name": "ЕУСПб",
@@ -90,65 +90,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "fb319db4b2f1",
-      "title": "XXVII Апрельская международная научная конференция имени Е.Г. Ясина",
-      "organizer": "Национальный исследовательский университет «Высшая школа экономики»",
-      "disciplines": [
-        "Экономика и менеджмент",
-        "Социология (включая демографию и антропологию)",
-        "Политология и международные отношения (включая ГМУ)"
-      ],
-      "event_start": "2027-04-13",
-      "event_end": "2027-04-16",
-      "submission_deadline": "2026-12-30",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.9,
-      "field_flags": [
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-12-06",
-      "status": "open",
-      "sources": [
-        {
-          "source": "hse_conf",
-          "source_name": "НИУ ВШЭ (конференции)",
-          "url": "https://conf.hse.ru/2027/",
-          "published_date": null
-        }
-      ]
-    },
-    {
-      "id": "4d2dd4605d40",
-      "title": "ХVII международная конференция «Африка: восстановление исторической справедливости и достижение подлинного суверенитета»",
-      "organizer": "Институт Африки Российской академии наук и Министерство науки и высшего образования Российской Федерации",
-      "disciplines": [
-        "Политология и международные отношения (включая ГМУ)"
-      ],
-      "event_start": "2027-05-26",
-      "event_end": "2027-05-27",
-      "submission_deadline": "2026-12-30",
-      "location": "Москва",
-      "format": "очно",
-      "official_url": null,
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-08-13",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ras_events",
-          "source_name": "РАН",
-          "url": "https://new.ras.ru/press-center/events-additional/khvii-mezhdunarodnaya-konferentsiya-afrika-vosstanovlenie-istoricheskoy-spravedlivosti-i-dostizhenie/",
-          "published_date": null
-        }
-      ]
-    },
     {
       "id": "97289dfbcc22",
       "title": "Общее место: теория и практика паблик-арта",
@@ -1138,6 +1079,65 @@
           "source": "hse_conf",
           "source_name": "НИУ ВШЭ (конференции)",
           "url": "https://economics.hse.ru/depe/announcements/1221372740.html",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "fb319db4b2f1",
+      "title": "XXVII Апрельская международная научная конференция имени Е.Г. Ясина",
+      "organizer": "Национальный исследовательский университет «Высшая школа экономики»",
+      "disciplines": [
+        "Экономика и менеджмент",
+        "Социология (включая демографию и антропологию)",
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2027-04-13",
+      "event_end": "2027-04-16",
+      "submission_deadline": "2026-12-30",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.9,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-06",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "hse_conf",
+          "source_name": "НИУ ВШЭ (конференции)",
+          "url": "https://conf.hse.ru/2027/",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "4d2dd4605d40",
+      "title": "ХVII международная конференция «Африка: восстановление исторической справедливости и достижение подлинного суверенитета»",
+      "organizer": "Институт Африки Российской академии наук и Министерство науки и высшего образования Российской Федерации",
+      "disciplines": [
+        "Политология и международные отношения (включая ГМУ)"
+      ],
+      "event_start": "2027-05-26",
+      "event_end": "2027-05-27",
+      "submission_deadline": "2026-12-30",
+      "location": "Москва",
+      "format": "очно",
+      "official_url": null,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-08-13",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ras_events",
+          "source_name": "РАН",
+          "url": "https://new.ras.ru/press-center/events-additional/khvii-mezhdunarodnaya-konferentsiya-afrika-vosstanovlenie-istoricheskoy-spravedlivosti-i-dostizhenie/",
           "published_date": null
         }
       ]
